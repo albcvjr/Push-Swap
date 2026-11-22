@@ -6,61 +6,64 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/22 21:47:28 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/22 22:58:14 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /* La funcion pop_last, recibe la direccion de memoria de un puntero
-	t_list (lista de nodos) y devuelve un puntero t_list. Extrae el ultimo
-	nodo de la lista y lo devuelve. */
+	t_list (lista de nodos) y devuelve un puntero t_list (una nueva lista con
+	ese nodo). Extrae el ultimo nodo de la lista y lo devuelve, utilizando
+	pop_node y ft_lstlast implementada en LIBFT. */
 
 t_list	*pop_last(t_list **list)
 {
-	pop_node(list, ft_lstlast(*list));
-	
-	char	*current;
-	char	*previous;
-	char	*last;
-
-	current = *list;
-	previous = NULL;
-	if (current == NULL)
+	if (list == NULL || *list == NULL)
 		return (NULL);
-	while (current->next == NULL)
-	{
-		last = current;
-		*list = NULL;
-		return (last);
-	}
-	if (!current->next == NULL)
-	{
-		previous->next = current;
-		current = current->next;
-		if (current->next == NULL)
-		{
-			
-		}
-	}
+	return (pop_node(list, ft_lstlast(*list)));
 }
 
 /* La funcion pop_first, recibe la direccion de memoria de un puntero t_list
 	y devuelve un puntero t_list. Extrae el primer elemento de la lista y
-	retorna ese elemento. */
+	retorna ese elemento, utilizando pop_node. */
 
 t_list	*pop_first(t_list **list)
 {
-	
+	if (list == NULL || *list == NULL)
+		return (NULL);
+	return (pop_node(list, *list));
 }
 
-/* La funcion pop_node, recibe la direccion de memoria de un puntero t_list y
-	un puntero t_list (lista de nodos) y devuelve un puntero t_list. Borra el
-	nodo en concreto, enlaza la lista y devuelve el nodo extraido. */
+/* La funcion pop_node, recibe la direccion de memoria de un puntero t_list
+	(para poder modificar la lista original **) y un puntero t_list
+	(lista de nodos) y devuelve un puntero t_list. Borra el nodo en concreto,
+	enlaza la lista y devuelve el nodo extraido. */
 
 t_list	*pop_node(t_list **list, t_list *node)
 {
-	
+	t_list	*current;
+	t_list	*previous;
+
+	if (list == NULL || *list == NULL || node == NULL)
+		return (NULL);
+	if (node == *list)
+	{
+		*list = node->next;
+		node->next = NULL;
+		return (node);
+	}
+	current =  *list;
+	while (current != NULL && current != node)
+	{
+		previous = current;
+		current = current->next;
+	}
+	if (current == NULL)
+		return (NULL);
+	previous->next = node->next;
+	node->next = NULL;
+	return (node);
 }
 
 /* La funcion compute_disorder, recibe un puntero t_list y devuelve un
