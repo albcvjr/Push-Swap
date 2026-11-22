@@ -6,11 +6,11 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/22 19:31:21 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/22 19:38:19 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libpushswap.h"
+#include "push_swap.h"
 
 /* La funcion pop_last, recibe la direccion de memoria de un puntero
 	t_list (lista de nodos) y devuelve un puntero t_list. Extrae el ultimo
