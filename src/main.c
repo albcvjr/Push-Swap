@@ -5,15 +5,14 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/22 19:23:54 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/22 19:23:57 by dbenjume         ###   ########.fr       */
+/*   Created: 2026/11/22 20:28:25 by dbenjume          #+#    #+#             */
+/*   Updated: 2026/11/22 21:47:30 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "push_swap.h"
 
-int	main(void)
+int	main(int argc, char **argv)
 {
 	ft_printf("Hola Mundo");
 	return (0);

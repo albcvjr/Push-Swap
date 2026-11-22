@@ -1,10 +1,10 @@
-NAME		= push_swap.a
+NAME	= push_swap
 
 INCLUDE_DIR	= includes/
 
 TEST_DIR	= ./tests
-TEST_SRCS	= main.c
-TEST_OUTPUT	= a.out
+TEST_FILES	= main.c
+TEST_SRCS	= $(addprefix $(TEST_DIR)/,$(TEST_FILES))
 
 LIBFT_DIR	= ./libft
 LIBFT		= $(LIBFT_DIR)/libft.a
@@ -12,28 +12,22 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 SRCS_DIR	= ./src
 SRCS_FILES	= main.c
 SRCS		= $(addprefix $(SRCS_DIR)/,$(SRCS_FILES))
-OBJS		= $(SRCS:.c=.o)
 
 CC=cc
 CFLAGS=-Wall -Wextra -Werror -I$(INCLUDE_DIR)
 
 all: $(NAME)
 
-$(NAME): $(LIBFT) $(OBJS)
-	cp $(LIBFT) $(NAME)
-	ar rc $(NAME) $(OBJS)
+$(NAME): $(LIBFT)
+	$(CC) $(CFLAGS) $(SRCS) $(LIBFT) -o $(NAME)
 
 test: $(NAME)
-	$(CC) $(CFLAGS) $(addprefix $(TEST_DIR)/,$(TEST_SRCS)) $(NAME) -o $(TEST_OUTPUT) 2>&1; ./$(TEST_OUTPUT)
-
-%.o: %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) $(TEST_SRCS) $(LIBFT) -o $(NAME) 2>&1; ./$(NAME)
 
 $(LIBFT):
 	make -C $(LIBFT_DIR)
 
 clean:
-	rm -rf $(OBJS)
 	make -C $(LIBFT_DIR) clean
 
 fclean: clean
