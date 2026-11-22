@@ -22,7 +22,7 @@ $(NAME): $(LIBFT) $(OBJS)
 	ar rc $(NAME) $(OBJS)
 
 test: $(NAME)
-	$(CC) $(CFLAGS) $(addprefix $(TEST_DIR)/,$(TEST_SRCS)) $(NAME) -o $(TEST_OUTPUT); ./$(TEST_OUTPUT)
+	$(CC) $(CFLAGS) $(addprefix $(TEST_DIR)/,$(TEST_SRCS)) $(NAME) -o $(TEST_OUTPUT) 2>&1; ./$(TEST_OUTPUT)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
