@@ -9,7 +9,9 @@ TEST_OUTPUT	= a.out
 LIBFT_DIR	= ./libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
-SRCS		= main.c
+SRCS_DIR	= ./src
+SRCS_FILES	= main.c
+SRCS		= $(addprefix $(SRCS_DIR)/,$(SRCS_FILES))
 OBJS		= $(SRCS:.c=.o)
 
 CC=cc
