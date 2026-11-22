@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/22 18:36:58 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/22 19:31:21 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,28 @@
 
 t_list	*pop_last(t_list **list)
 {
-	
+	char	*current;
+	char	*previous;
+	char	*last;
+
+	current = *list;
+	previous = NULL;
+	if (current == NULL)
+		return (NULL);
+	if (current->next == NULL)
+	{
+		*list = NULL;
+		return (current);
+	}
+	if (!current->next == NULL)
+	{
+		previous->next = current;
+		current = current->next;
+		if (current->next == NULL)
+		{
+			
+		}
+	}
 }
 
 /* La funcion pop_first, recibe la direccion de memoria de un puntero t_list
@@ -42,7 +63,7 @@ t_list	*pop_node(t_list **list, t_list *node)
 /* La funcion compute_disorder, recibe un puntero t_list y devuelve un
 	numero entero. Calcula el desorden de la lista recibida, recorriendo esta
 	y comprobando, mediante comparacion de nodos, la cantidad de posiciones
-	incorrectas. */
+	incorrectas. El total, son todas las comparaciones que hace entre nodos. */
 
 int	compute_disorder(t_list *list)
 {

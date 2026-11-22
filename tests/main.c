@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:01:52 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/22 19:31:45 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/22 19:37:01 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@
 
 int	main(void)
 {
-	ft_printf("Hola Mundo");
+	ft_printf("GTA6");
 	return (0);
 }
