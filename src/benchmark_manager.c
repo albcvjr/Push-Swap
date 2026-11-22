@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 00:02:18 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 00:10:42 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,23 +33,32 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 	benchmark->rrr = 0;
 }
 
-void	ft_update_benchmark(char *arg, t_benchmark *benchmark)
+int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
 	if (ft_strlcmp(arg, "simple", ft_strlen("simple")) == 0)
 	{
 		benchmark->strategy = "Simple";
-		benchmark->complexety = "O(n²)";		
+		benchmark->complexety = "O(n²)";
+		benchmark->fun = ft_selection_sort;		
 	}
 	else if (ft_strlcmp(arg, "medium", ft_strlen("medium")) == 0)
 	{
 		benchmark->strategy = "Medium";
 		benchmark->complexety = "O(n√n)";
+		benchmark->fun = ft_buket_sort;
 	}
 	else if (ft_strlcmp(arg, "complex", ft_strlen("complex")) == 0)
 	{
 		benchmark->strategy = "Complex";
 		benchmark->complexety = "O(n log n)";
+		benchmark->fun = ft_radix_sort;
 	}
+	else if (ft_strisnum(arg))
+		ft_lstadd_front(&benchmark->stack_a, ft_lstnew(ft_atoi(arg)));
+	else
+		return (1);
+	return (0);
+
 }
 
 void	ft_calculate_benchmark(t_benchmark *benchmark)
@@ -59,10 +68,19 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 	{
 		benchmark->strategy = "Adaptive";
 		if (benchmark->disorder < 20)
+		{
 			benchmark->complexety = "O(n²)";
+			benchmark->fun = ft_selection_sort;
+		}
 		else if (benchmark->disorder < 50)
+		{
 			benchmark->complexety = "O(n√n)";
+			benchmark->fun = ft_buket_sort;
+		}
 		else
+		{
 			benchmark->complexety = "O(n log n)";
+			benchmark->fun = ft_radix_sort;
+		}
 	}
 }

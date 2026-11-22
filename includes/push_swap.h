@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/22 23:40:33 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 00:13:01 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 typedef struct s_benchmark
 {
-	void	(*fun)(t_list *, t_list *, t_benchmark *);
+	void	(*fun)(t_benchmark *);
 	t_list	*stack_a;
 	t_list	*stack_b;
 	size_t	disorder;
@@ -57,7 +57,8 @@ void	ft_buket_sort(t_benchmark *benchmark);
 void	ft_radix_sort(t_benchmark *benchmark);
 int		ft_printfe(char const *format, ...);
 void	ft_init_benchmark(t_benchmark *benchmark);
-void	ft_update_benchmark(t_benchmark *benchmark);
+int		ft_update_benchmark(char *arg, t_benchmark *benchmark);
 void	ft_calculate_benchmark(t_benchmark *benchmark);
+int		ft_strisnum(char *arg);
 
 #endif
