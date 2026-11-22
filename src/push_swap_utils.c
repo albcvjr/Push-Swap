@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/22 19:38:19 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/22 21:47:28 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@
 
 t_list	*pop_last(t_list **list)
 {
+	pop_node(list, ft_lstlast(*list));
+	
 	char	*current;
 	char	*previous;
 	char	*last;
@@ -26,10 +28,11 @@ t_list	*pop_last(t_list **list)
 	previous = NULL;
 	if (current == NULL)
 		return (NULL);
-	if (current->next == NULL)
+	while (current->next == NULL)
 	{
+		last = current;
 		*list = NULL;
-		return (current);
+		return (last);
 	}
 	if (!current->next == NULL)
 	{
@@ -53,7 +56,7 @@ t_list	*pop_first(t_list **list)
 
 /* La funcion pop_node, recibe la direccion de memoria de un puntero t_list y
 	un puntero t_list (lista de nodos) y devuelve un puntero t_list. Borra el
-	nodo anterior, enlaza la lista y devuelve el nodo anterior. */
+	nodo en concreto, enlaza la lista y devuelve el nodo extraido. */
 
 t_list	*pop_node(t_list **list, t_list *node)
 {
@@ -65,12 +68,12 @@ t_list	*pop_node(t_list **list, t_list *node)
 	y comprobando, mediante comparacion de nodos, la cantidad de posiciones
 	incorrectas. El total, son todas las comparaciones que hace entre nodos. */
 
-int	compute_disorder(t_list *list)
+size_t	compute_disorder(t_list *list)
 {
-	int		mistakes;
-	int		total;
-	t_list	node_i;
-	t_list	node_j;
+	size_t	mistakes;
+	size_t	total;
+	t_list	*node_i;
+	t_list	*node_j;
 
 	mistakes = 0;
 	total = 0;
