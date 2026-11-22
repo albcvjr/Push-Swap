@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/22 20:27:58 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/22 21:44:26 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,7 +49,6 @@ void	rb(t_list *la, t_list *lb, t_benchmark benchmark);
 void	rr(t_list *la, t_list *lb, t_benchmark benchmark);
 void	rra(t_list *la, t_list *lb, t_benchmark benchmark);
 void	rrb(t_list *la, t_list *lb, t_benchmark benchmark);
-void	rrr(t_list *la, t_list *lb, t_benchmark benchmark);
 void	rrr(t_list *la, t_list *lb, t_benchmark benchmark);
 void	selection_sort(t_list *la, t_list *lb, t_benchmark benchmark);
 void	buket_sort(t_list *la, t_list *lb, t_benchmark benchmark);
