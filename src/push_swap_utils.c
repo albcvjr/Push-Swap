@@ -3,21 +3,30 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap_utils.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/22 23:08:44 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/22 23:20:00 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-/* La funcion pop_node, recibe la direccion de memoria de un puntero t_list
+/* 
+	La funcion pop_node, recibe la direccion de memoria de un puntero t_list
 	(para poder modificar la lista original **) y un puntero t_list
 	(lista de nodos) y devuelve un puntero t_list. Borra el nodo en concreto,
-	enlaza la lista y devuelve el nodo extraido. */
+	enlaza la lista y devuelve el nodo extraido.
+	
+	Args:
+		t_list **list: lista original
+		t_list *node: nodo a eliminar
+		
+	Return: 
+		t_list: nodo eliminado
+*/
 
-t_list	*pop_node(t_list **list, t_list *node)
+t_list	*ft_pop_node(t_list **list, t_list *node)
 {
 	t_list	*current;
 	t_list	*previous;
@@ -48,7 +57,7 @@ t_list	*pop_node(t_list **list, t_list *node)
 	ese nodo). Extrae el ultimo nodo de la lista y lo devuelve, utilizando
 	pop_node y ft_lstlast, implementada en LIBFT. */
 
-t_list	*pop_last(t_list **list)
+t_list	*ft_pop_last(t_list **list)
 {
 	if (list == NULL || *list == NULL)
 		return (NULL);
@@ -59,7 +68,7 @@ t_list	*pop_last(t_list **list)
 	y devuelve un puntero t_list. Extrae el primer elemento de la lista y
 	retorna ese elemento, utilizando pop_node. */
 
-t_list	*pop_first(t_list **list)
+t_list	*ft_pop_first(t_list **list)
 {
 	if (list == NULL || *list == NULL)
 		return (NULL);
@@ -71,7 +80,7 @@ t_list	*pop_first(t_list **list)
 	esta y comprobando, mediante comparacion de nodos, la cantidad de posiciones
 	incorrectas. El total, son todas las comparaciones que hace entre nodos. */
 
-size_t	compute_disorder(t_list *list)
+size_t	ft_compute_disorder(t_list *list)
 {
 	size_t	mistakes;
 	size_t	total;
