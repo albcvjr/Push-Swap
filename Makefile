@@ -1,25 +1,31 @@
-NAME		= push_swap
-SRC_DIR		= ./
-TEST_DIR	= ./tests
+NAME		= push_swap.a
 
 INCLUDE_DIR	= includes/
+
+TEST_DIR	= ./tests
+TEST_SRCS	= main.c
+TEST_OUTPUT	= a.out
 
 LIBFT_DIR	= ./libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
 SRCS		= main.c
-TEST_SRCS	= main.c
+OBJS		= $(SRCS:.c=.o)
 
 CC=cc
 CFLAGS=-Wall -Wextra -Werror -I$(INCLUDE_DIR)
 
 all: $(NAME)
 
-$(NAME): $(LIBFT)
-	$(CC) $(CFLAGS) $(addprefix $(SRC_DIR)/,$(SRCS)) $(LIBFT)
+$(NAME): $(LIBFT) $(OBJS)
+	cp $(LIBFT) $(NAME)
+	ar rc $(NAME) $(OBJS)
 
-test: $(LIBFT)
-	$(CC) $(CFLAGS) $(addprefix $(TEST_DIR)/,$(TEST_SRCS)) $(LIBFT); ./a.out
+test: $(NAME)
+	$(CC) $(CFLAGS) $(addprefix $(TEST_DIR)/,$(TEST_SRCS)) $(NAME) -o $(TEST_OUTPUT); ./$(TEST_OUTPUT)
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
 
 $(LIBFT):
 	make -C $(LIBFT_DIR)

@@ -1,5 +1,4 @@
 NAME=libft.a
-SRC_DIR = ./
 
 INCLUDE_DIR = ../includes/
 
