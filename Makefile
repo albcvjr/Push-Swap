@@ -2,16 +2,19 @@ NAME	= push_swap
 
 INCLUDE_DIR	= includes/
 
-TEST_DIR	= ./tests
-TEST_FILES	= main.c
-TEST_SRCS	= $(addprefix $(TEST_DIR)/,$(TEST_FILES))
-
 LIBFT_DIR	= ./libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
-SRCS_DIR	= ./src
-SRCS_FILES	= main.c
-SRCS		= $(addprefix $(SRCS_DIR)/,$(SRCS_FILES))
+SRC_DIR	= ./src
+SRC_FILES	= front_last_utils.c last_front_utils.c main.c \
+			push_swap_utils.c push_utils.c sort_algorithms.c \
+			swap_utils.c
+SRCS		= $(addprefix $(SRC_DIR)/,$(SRC_FILES))
+
+
+TEST_DIR	= ./tests
+TEST_FILES	= main.c
+TEST_SRCS	= $(addprefix $(TEST_DIR)/,$(TEST_FILES)) $(addprefix $(SRC_DIR)/,$(filter-out main.c, $(SRC_FILES)))
 
 CC=cc
 CFLAGS=-Wall -Wextra -Werror -I$(INCLUDE_DIR)
@@ -22,7 +25,7 @@ $(NAME): $(LIBFT)
 	$(CC) $(CFLAGS) $(SRCS) $(LIBFT) -o $(NAME)
 
 test: $(NAME)
-	$(CC) $(CFLAGS) $(TEST_SRCS) $(LIBFT) -o $(NAME) 2>&1; ./$(NAME)
+	$(CC) $(CFLAGS) $(TEST_SRCS) $(SRCS) $(LIBFT) -o $(NAME) 2>&1; ./$(NAME)
 
 $(LIBFT):
 	make -C $(LIBFT_DIR)

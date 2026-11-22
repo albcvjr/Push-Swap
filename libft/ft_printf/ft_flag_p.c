@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 19:46:49 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/10/31 15:41:27 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/22 22:41:31 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ static int	_number_size(size_t number)
 	return (i);
 }
 
-int	ft_flag_p(size_t arg)
+int	ft_flag_p(size_t arg, int fd)
 {
 	if (!arg)
 	{
@@ -33,6 +33,6 @@ int	ft_flag_p(size_t arg)
 		return (ft_strlen("(nil)"));
 	}
 	ft_putstr_fd("0x", 1);
-	ft_putsizet_map_fd(arg, "0123456789abcdef", 1);
+	ft_putsizet_map_fd(arg, "0123456789abcdef", fd);
 	return (_number_size(arg) + 2);
 }
