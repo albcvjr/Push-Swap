@@ -6,34 +6,34 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 20:41:27 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/10/31 15:32:05 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/22 22:46:11 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int	_type_flag(va_list args, const char *format)
+static int	_type_flag(va_list args, const char *format, int fd)
 {
 	if (*format == 'c')
-		return (ft_flag_c(va_arg(args, int)));
+		return (ft_flag_c(va_arg(args, int), fd));
 	else if (*format == 's')
-		return (ft_flag_s(va_arg(args, char *)));
+		return (ft_flag_s(va_arg(args, char *), fd));
 	else if (*format == 'p')
-		return (ft_flag_p(va_arg(args, size_t)));
+		return (ft_flag_p(va_arg(args, size_t), fd));
 	else if (*format == 'd')
-		return (ft_flag_d(va_arg(args, int)));
+		return (ft_flag_d(va_arg(args, int), fd));
 	else if (*format == 'i')
-		return (ft_flag_i(va_arg(args, int)));
+		return (ft_flag_i(va_arg(args, int), fd));
 	else if (*format == 'u')
-		return (ft_flag_u(va_arg(args, unsigned int)));
+		return (ft_flag_u(va_arg(args, unsigned int), fd));
 	else if (*format == 'x')
-		return (ft_flag_x(va_arg(args, unsigned int)));
+		return (ft_flag_x(va_arg(args, unsigned int), fd));
 	else if (*format == 'X')
-		return (ft_flag_xc(va_arg(args, unsigned int)));
+		return (ft_flag_xc(va_arg(args, unsigned int), fd));
 	else if (*format == '%')
-		return (ft_flag_c('%'));
+		return (ft_flag_c('%', fd));
 	else
-		return (ft_flag_bad(*format));
+		return (ft_flag_bad(*format, fd));
 }
 
 static int	check_bounds(size_t start, char const *format, va_list args)
@@ -62,7 +62,7 @@ int	ft_printf(char const *format, ...)
 	while (needle)
 	{
 		write(1, format + start, needle - (format + start));
-		size += needle - (format + start) + _type_flag(args, needle + 1);
+		size += needle - (format + start) + _type_flag(args, needle + 1, 1);
 		start = needle - format + 2;
 		if (!check_bounds(start, format, args))
 			return (size);
