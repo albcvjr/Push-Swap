@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:33:11 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 21:43:48 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ typedef struct s_benchmark
 t_list	*ft_pop_last(t_list **list);
 t_list	*ft_pop_first(t_list **list);
 t_list	*ft_pop_node(t_list **list, t_list *node);
-int		ft_compute_disorder(t_list *list);
+size_t	ft_compute_disorder(t_list *list);
 void	ft_sa(t_benchmark *benchmark);
 void	ft_sb(t_benchmark *benchmark);
 void	ft_ss(t_benchmark *benchmark);
