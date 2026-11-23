@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 00:12:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:46:13 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:30:06 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,8 @@
 */
 int		ft_strisint(char *arg)
 {
-	if (ft_strncmp(ft_itoa(ft_atoi(arg)), arg, ft_strlen(arg) + 1) == 0)
-		return (1);
-	return (0);
+	char to_str;
+
+	to_str = ft_itoa(ft_atoi(arg));
+	return (ft_strncmp(to_str, arg, ft_strlen(arg) + 1) == 0);
 }
