@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 20:09:29 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 20:33:44 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 typedef struct s_benchmark
 {
-	void	(*fun)(t_benchmark *);
+	void	(*sort)(t_benchmark *);
 	t_list	*stack_a;
 	t_list	*stack_b;
 	size_t	disorder;
