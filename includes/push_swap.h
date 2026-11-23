@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:43:48 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/23 22:03:27 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,7 +61,7 @@ int		ft_update_benchmark(char *arg, t_benchmark *benchmark);
 void	ft_calculate_benchmark(t_benchmark *benchmark);
 int		ft_strisint(char *arg);
 void	ft_print_benchmark(t_benchmark *benchmark);
-void	ft_clear_data(int *data);
+void	ft_clear_data(void *data);
 int		*ft_create_data(int data);
 
 #endif

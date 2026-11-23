@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:28:01 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:02:44 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 	Args:
 		int *data: puntero del dato
 */
-void	ft_clear_data(int *data)
+void	ft_clear_data(void *data)
 {
 	free(data);
 }

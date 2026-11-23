@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:30:10 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:04:14 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,19 +53,19 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 	void	*data;
 	void	*node;
 	
-	if (ft_strlcmp(arg, "--simple", ft_strlen("--simple") + 1) == 0)
+	if (ft_strncmp(arg, "--simple", ft_strlen("--simple") + 1) == 0)
 	{
 		benchmark->strategy = "Simple";
 		benchmark->complexety = "O(n²)";
 		benchmark->sort = ft_selection_sort;		
 	}
-	else if (ft_strlcmp(arg, "--medium", ft_strlen("--medium") + 1) == 0)
+	else if (ft_strncmp(arg, "--medium", ft_strlen("--medium") + 1) == 0)
 	{
 		benchmark->strategy = "Medium";
 		benchmark->complexety = "O(n√n)";
 		benchmark->sort = ft_buket_sort;
 	}
-	else if (ft_strlcmp(arg, "--complex", ft_strlen("--complex") + 1) == 0)
+	else if (ft_strncmp(arg, "--complex", ft_strlen("--complex") + 1) == 0)
 	{
 		benchmark->strategy = "Complex";
 		benchmark->complexety = "O(n log n)";
@@ -129,4 +129,5 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 */
 void	ft_print_benchmark(t_benchmark *benchmark)
 {
+	ft_printfe("Strat: %s", benchmark->strategy);
 }
