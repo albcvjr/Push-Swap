@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 00:10:42 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 18:44:49 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,4 +83,9 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 			benchmark->fun = ft_radix_sort;
 		}
 	}
+}
+
+
+void	ft_print_benchmark(t_benchmark *benchmark)
+{
 }
