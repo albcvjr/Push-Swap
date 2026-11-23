@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 18:45:15 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 20:09:29 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,5 +61,7 @@ int		ft_update_benchmark(char *arg, t_benchmark *benchmark);
 void	ft_calculate_benchmark(t_benchmark *benchmark);
 int		ft_strisnum(char *arg);
 void	ft_print_benchmark(t_benchmark *benchmark);
+void	clear_data(int *data);
+int		*create_data(int data);
 
 #endif
