@@ -6,12 +6,20 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 18:44:49 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 20:19:11 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
+
+/* 
+	Descripcion:
+		La funcion ft_init_benchmark inicializa los datos del benchmark.
+	
+	Args:
+		t_benchmark *benchmark: datos del benchmark
+*/
 void	ft_init_benchmark(t_benchmark *benchmark)
 {
 	benchmark->fun = NULL;
@@ -33,6 +41,13 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 	benchmark->rrr = 0;
 }
 
+/* 
+	Descripcion:
+		La funcion ft_update_benchmark actualiza flags del benchmark.
+	
+	Args:
+		t_benchmark *benchmark: datos del benchmark
+*/
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
 	if (ft_strlcmp(arg, "simple", ft_strlen("simple")) == 0)
@@ -61,6 +76,14 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 
 }
 
+/* 
+	Descripcion:
+		La funcion ft_calculate_benchmark sececciona la estrategia
+		si no hay flags.
+	
+	Args:
+		t_benchmark *benchmark: datos del benchmark
+*/
 void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
 	benchmark->disorder = ft_compute_disorder(benchmark->stack_a);
@@ -85,7 +108,13 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 	}
 }
 
-
+/* 
+	Descripcion:
+		La funcion ft_print_benchmark mprime los datos del benchmark.
+	
+	Args:
+		t_benchmark *benchmark: datos del benchmark
+*/
 void	ft_print_benchmark(t_benchmark *benchmark)
 {
 }
