@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 20:28:25 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:30:12 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:17:35 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,5 +28,6 @@ int	main(int argc, char **argv)
 	ft_calculate_benchmark(&benchmark);
 	benchmark.sort(&benchmark);
 	ft_print_benchmark(&benchmark);
+	ft_clear_benchmark(&benchmark);
 	return (0);
 }

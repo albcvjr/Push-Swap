@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 22:15:17 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:19:36 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -130,4 +130,9 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 void	ft_print_benchmark(t_benchmark *benchmark)
 {
 	ft_printfe("Strat: %s\n", benchmark->strategy);
+}
+
+void	ft_clear_benchmark(t_benchmark *benchmark)
+{
+	ft_lstclear(&(benchmark->stack_a), ft_clear_data);
 }
