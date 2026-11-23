@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 20:34:29 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 21:30:10 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,6 +50,9 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 */
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
+	void	*data;
+	void	*node;
+	
 	if (ft_strlcmp(arg, "--simple", ft_strlen("--simple") + 1) == 0)
 	{
 		benchmark->strategy = "Simple";
@@ -68,12 +71,22 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 		benchmark->complexety = "O(n log n)";
 		benchmark->sort = ft_radix_sort;
 	}
-	else if (ft_strisnum(arg))
-		ft_lstadd_front(&benchmark->stack_a, ft_lstnew(ft_atoi(arg)));
+	else if (ft_strisint(arg))
+	{
+		data = ft_create_data(ft_atoi(arg));
+		if (!data)
+			ft_lstclear(&(benchmark->stack_a), ft_clear_data);
+		node = ft_lstnew(data);
+		if (!node)
+		{
+			 ft_clear_data(data);
+			ft_lstclear(&(benchmark->stack_a), ft_clear_data);
+		}
+		ft_lstadd_front(&(benchmark->stack_a), node);
+	}
 	else
-		return (1);
-	return (0);
-
+		return (0);
+	return (1);
 }
 
 /* 
@@ -87,24 +100,23 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
 	benchmark->disorder = ft_compute_disorder(benchmark->stack_a);
-	if (!benchmark->strategy)
+	if (benchmark->strategy)
+		return ;
+	benchmark->strategy = "Adaptive";
+	if (benchmark->disorder < 20)
 	{
-		benchmark->strategy = "Adaptive";
-		if (benchmark->disorder < 20)
-		{
-			benchmark->complexety = "O(n²)";
-			benchmark->sort = ft_selection_sort;
-		}
-		else if (benchmark->disorder < 50)
-		{
-			benchmark->complexety = "O(n√n)";
-			benchmark->sort = ft_buket_sort;
-		}
-		else
-		{
-			benchmark->complexety = "O(n log n)";
-			benchmark->sort = ft_radix_sort;
-		}
+		benchmark->complexety = "O(n²)";
+		benchmark->sort = ft_selection_sort;
+	}
+	else if (benchmark->disorder < 50)
+	{
+		benchmark->complexety = "O(n√n)";
+		benchmark->sort = ft_buket_sort;
+	}
+	else
+	{
+		benchmark->complexety = "O(n log n)";
+		benchmark->sort = ft_radix_sort;
 	}
 }
 

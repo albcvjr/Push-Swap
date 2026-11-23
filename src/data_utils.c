@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 20:12:07 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 21:28:01 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,12 @@
 
 /* 
 	Descripcion:
-		La funcion clear_data libera la memoria del dato.
+		La funcion ft_clear_data libera la memoria del dato.
 	
 	Args:
 		int *data: puntero del dato
 */
-void	clear_data(int *data)
+void	ft_clear_data(int *data)
 {
 	free(data);
 }
@@ -27,12 +27,12 @@ void	clear_data(int *data)
 
 /* 
 	Descripcion:
-		La funcion create_data reserva la memoria del dato.
+		La funcion ft_create_data reserva la memoria del dato.
 	
 	Args:
 		int data: valor del dato
 */
-int	*create_data(int data)
+int	*ft_create_data(int data)
 {
 	int	*ret;
 
