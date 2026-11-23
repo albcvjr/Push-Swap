@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 00:12:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 21:17:07 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 21:46:13 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,4 +20,9 @@
 	Args:
 		char *arg: rl string a comprobar
 */
-int		ft_strisint(char *arg);
+int		ft_strisint(char *arg)
+{
+	if (ft_strncmp(ft_itoa(ft_atoi(arg)), arg, ft_strlen(arg) + 1) == 0)
+		return (1);
+	return (0);
+}
