@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 20:28:25 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 18:52:08 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:16:31 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,14 +22,15 @@ int	main(int argc, char **argv)
 	while (i < argc)
 		if (!ft_update_benchmark(argv[i++], &benchmark))
 		{
-			ft_printfe("Error");
+			ft_clear_benchmark(&benchmark);
+			ft_printfe(ERROR_MSG);
 			return (1);
 		}
 	ft_calculate_benchmark(&benchmark);
 	if (!benchmark.sort(&benchmark))
 	{
 		ft_clear_benchmark(&benchmark);
-		ft_printfe("Error");
+		ft_printfe(ERROR_MSG);
 		return (1);
 	}
 	ft_print_benchmark(&benchmark);

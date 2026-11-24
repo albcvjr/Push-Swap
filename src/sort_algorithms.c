@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 18:53:53 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:18:47 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@
 */
 int	ft_selection_sort(t_benchmark *benchmark)
 {
-	(void)benchmark;
+	ft_pb(benchmark);
 	return (1);
 }
 
@@ -38,7 +38,8 @@ int	ft_selection_sort(t_benchmark *benchmark)
 */
 int	ft_buket_sort(t_benchmark *benchmark)
 {
-	(void)benchmark;
+	ft_pb(benchmark);
+	ft_pb(benchmark);
 	return (1);
 }
 
@@ -53,6 +54,8 @@ int	ft_buket_sort(t_benchmark *benchmark)
 */
 int	ft_radix_sort(t_benchmark *benchmark)
 {
-	(void)benchmark;
+	ft_pb(benchmark);
+	ft_pb(benchmark);
+	ft_pb(benchmark);
 	return (1);
 }

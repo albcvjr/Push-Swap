@@ -6,12 +6,16 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 19:04:24 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:35:02 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
+
+# ifndef ERROR_MSG
+#  define ERROR_MSG "Error"
+# endif
 
 # include "libft.h"
 # include "ft_printf.h"
@@ -40,6 +44,7 @@ typedef struct s_benchmark
 t_list	*ft_pop_last(t_list **list);
 t_list	*ft_pop_first(t_list **list);
 t_list	*ft_pop_node(t_list **list, t_list *node);
+t_list	*ft_lstreduce(t_list *list, t_list *(*f)(t_list *node1, t_list *node2));
 size_t	ft_compute_disorder(t_list *list);
 void	ft_sa(t_benchmark *benchmark);
 void	ft_sb(t_benchmark *benchmark);
@@ -63,5 +68,6 @@ void	ft_clear_benchmark(t_benchmark *benchmark);
 int		ft_strisint(char *str);
 void	ft_print_benchmark(t_benchmark *benchmark);
 int		*ft_create_data(int data);
+t_list	*max(t_list *node1, t_list *node2);
 
 #endif
