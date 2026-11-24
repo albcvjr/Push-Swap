@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 19:34:51 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 20:07:18 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,9 +35,9 @@ int	*ft_create_data(int data)
 		t_list *node1: nodo 1
 		t_list *node2: nodo 2
 */
-t_list *max(t_list *node1, t_list *node2)
+t_list *min(t_list *node1, t_list *node2)
 {
-	if (node1->content > node2->content)
+	if (node1->content < node2->content)
 		return (node1);
 	return (node2);
 }

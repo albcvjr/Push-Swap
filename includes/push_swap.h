@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 19:35:02 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 20:07:24 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,6 +68,6 @@ void	ft_clear_benchmark(t_benchmark *benchmark);
 int		ft_strisint(char *str);
 void	ft_print_benchmark(t_benchmark *benchmark);
 int		*ft_create_data(int data);
-t_list	*max(t_list *node1, t_list *node2);
+t_list	*min(t_list *node1, t_list *node2);
 
 #endif
