@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 20:16:35 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 21:30:24 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,17 +23,17 @@
 */
 int	ft_selection_sort(t_benchmark *benchmark)
 {
-	t_list *aux;
+	t_list *min_node;
 	t_list *iter;
 
-	while (ft_lstsize(benchmark->stack_a))
+	while (ft_lstsize(benchmark->stack_a) && ft_compute_disorder(benchmark->stack_a))
 	{
-		aux = ft_lstreduce(benchmark->stack_a, min);
+		min_node = ft_lstreduce(benchmark->stack_a, min);
 		iter = benchmark->stack_a;
-		while(iter != aux)
+		while(iter != min_node)
 		{
-			ft_ra(benchmark);
 			iter = iter->next;			
+			ft_ra(benchmark);
 		}
 		ft_pb(benchmark);
 	}

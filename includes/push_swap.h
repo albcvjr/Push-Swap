@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 20:07:24 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 21:29:20 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,7 @@ typedef struct s_benchmark
 	size_t	disorder;
 	char	*strategy;
 	char	*complexety;
+	int		show_benchmark;
 	size_t	sa;
 	size_t	sb;
 	size_t	ss;

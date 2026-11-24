@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 19:16:11 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 21:12:24 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,7 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 	benchmark->stack_a = NULL;
 	benchmark->stack_b = NULL;
 	benchmark->disorder = 0; 
+	benchmark->show_benchmark = 0;
 	benchmark->strategy = NULL;
 	benchmark->complexety = NULL;
 	benchmark->sa = 0;
@@ -70,6 +71,10 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 		benchmark->strategy = "Complex";
 		benchmark->complexety = "O(n log n)";
 		benchmark->sort = ft_radix_sort;
+	}
+	else if (ft_strncmp(arg, "--bench", ft_strlen("--bench") + 1) == 0)
+	{
+		benchmark->show_benchmark = 1;
 	}
 	else if (ft_strisint(arg))
 	{
