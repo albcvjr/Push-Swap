@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 22:38:13 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/23 23:11:34 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -133,7 +133,22 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 */
 void	ft_print_benchmark(t_benchmark *benchmark)
 {
-	ft_printfe("Strat: %s\n", benchmark->strategy);
+	char decimals[3];
+	
+	decimals[0] = benchmark->disorder%10 + '0';
+	decimals[1] = benchmark->disorder/10%10 + '0';
+	decimals[2] = 0;
+	ft_printfe("[bench] disorder:    %i.%s%%\n", benchmark->disorder/100, decimals);
+	ft_printfe("[bench] strategy:    %s / %s\n", benchmark->strategy, benchmark->complexety);
+	ft_printfe("[bench] total_ops:    %t\n", 
+		benchmark->sa + benchmark->sb + benchmark->ss + benchmark->pa + benchmark->pb + 
+		benchmark->ra + benchmark->rb + benchmark->rr + benchmark->rra + benchmark->rrb + benchmark->rrr
+	);
+	ft_printfe("[bench] sa:    %t    sb:    %t    ss:    %t    pa:    %t    pb:    %t\n", 
+		benchmark->sa, benchmark->sb, benchmark->ss, benchmark->pa, benchmark->pb);
+	ft_printfe("[bench] ra:    %t    rb:    %t    rr:    %t    rra:    %t    rrb:    %t    rrr:    %t\n", 
+		benchmark->ra, benchmark->rb, benchmark->rr, benchmark->rra, benchmark->rrb, benchmark->rrr);
+	ft_printfe("[bench] dirorder: %s\n", benchmark->strategy);
 }
 
 void	ft_clear_benchmark(t_benchmark *benchmark)
