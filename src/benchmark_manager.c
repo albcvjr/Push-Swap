@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 18:47:41 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:04:41 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -148,10 +148,9 @@ void	ft_print_benchmark(t_benchmark *benchmark)
 		benchmark->sa, benchmark->sb, benchmark->ss, benchmark->pa, benchmark->pb);
 	ft_printfe("[bench] ra:    %t    rb:    %t    rr:    %t    rra:    %t    rrb:    %t    rrr:    %t\n", 
 		benchmark->ra, benchmark->rb, benchmark->rr, benchmark->rra, benchmark->rrb, benchmark->rrr);
-	ft_printfe("[bench] dirorder: %s\n", benchmark->strategy);
 }
 
 void	ft_clear_benchmark(t_benchmark *benchmark)
 {
-	ft_lstclear(&(benchmark->stack_a), ft_clear_data);
+	ft_lstclear(&(benchmark->stack_a), free);
 }

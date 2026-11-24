@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:01:52 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 18:35:53 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:03:54 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,38 +44,24 @@ void	print_stack(t_list *stack)
 
 int	main(void)
 {
-	t_list	*stack;
 	t_list	*node;
-
-	stack = NULL;
+	t_benchmark	benchmark;
+	
+	ft_init_benchmark(&benchmark);
 	node = new_node(42);
-	if (node == NULL)
-	{
-		ft_lstclear(&stack, free);
-		return (1);
-	}
-	ft_lstadd_back(&stack, node);
+	ft_lstadd_back(&benchmark.stack_a, node);
 	ft_printf("añadido 1\n");
 	
 	node = new_node(43);
-	if (node == NULL)
-	{
-		ft_lstclear(&stack, free);
-		return (1);
-	}
-	ft_lstadd_back(&stack, node);
+	ft_lstadd_back(&benchmark.stack_a, node);
 	ft_printf("añadido 2\n");
 	
 	node = new_node(44);
-	if (node == NULL)
-	{
-		ft_lstclear(&stack, free);
-		return (1);
-	}
-	ft_lstadd_back(&stack, node);
+	ft_lstadd_back(&benchmark.stack_a, node);
 	ft_printf("añadido 3\n");
-	print_stack(stack);
-	ft_printfe("%t\n", ft_compute_disorder(stack));
-	ft_lstclear(&stack, free);
+	print_stack(benchmark.stack_a);
+	ft_selection_sort(&benchmark);
+	ft_print_benchmark(&benchmark);
+	ft_lstclear(&benchmark.stack_a, free);
 	return (0);
 }

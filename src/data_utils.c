@@ -6,24 +6,11 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 22:02:44 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:04:09 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-/* 
-	Descripcion:
-		La funcion ft_clear_data libera la memoria del dato.
-	
-	Args:
-		int *data: puntero del dato
-*/
-void	ft_clear_data(void *data)
-{
-	free(data);
-}
-
 
 /* 
 	Descripcion:
