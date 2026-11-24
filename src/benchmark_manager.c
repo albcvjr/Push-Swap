@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 23:11:34 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 18:47:41 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,7 +86,7 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 			ft_clear_benchmark(benchmark);
 			return (0);
 		}
-		ft_lstadd_front(&(benchmark->stack_a), node);
+		ft_lstadd_back(&(benchmark->stack_a), node);
 	}
 	else
 		return (0);

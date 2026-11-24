@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 22:45:07 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 18:14:40 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 typedef struct s_benchmark
 {
-	void	(*sort)(struct s_benchmark *);
+	int	(*sort)(struct s_benchmark *);
 	t_list	*stack_a;
 	t_list	*stack_b;
 	size_t	disorder;
@@ -52,9 +52,9 @@ void	ft_rr(t_benchmark *benchmark);
 void	ft_rra(t_benchmark *benchmark);
 void	ft_rrb(t_benchmark *benchmark);
 void	ft_rrr(t_benchmark *benchmark);
-void	ft_selection_sort(t_benchmark *benchmark);
-void	ft_buket_sort(t_benchmark *benchmark);
-void	ft_radix_sort(t_benchmark *benchmark);
+int		ft_selection_sort(t_benchmark *benchmark);
+int		ft_buket_sort(t_benchmark *benchmark);
+int		ft_radix_sort(t_benchmark *benchmark);
 int		ft_printfe(char const *format, ...);
 void	ft_init_benchmark(t_benchmark *benchmark);
 int		ft_update_benchmark(char *arg, t_benchmark *benchmark);

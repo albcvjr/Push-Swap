@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 22:05:21 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/24 18:15:20 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,10 @@
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-void	ft_selection_sort(t_benchmark *benchmark)
+int	ft_selection_sort(t_benchmark *benchmark)
 {
 	(void)benchmark;
+	return (0);
 }
 
 /* 
@@ -35,9 +36,10 @@ void	ft_selection_sort(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-void	ft_buket_sort(t_benchmark *benchmark)
+int	ft_buket_sort(t_benchmark *benchmark)
 {
 	(void)benchmark;
+	return (0);
 }
 
 /* 
@@ -49,7 +51,8 @@ void	ft_buket_sort(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-void	ft_radix_sort(t_benchmark *benchmark)
+int	ft_radix_sort(t_benchmark *benchmark)
 {
 	(void)benchmark;
+	return (0);
 }
