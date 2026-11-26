@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 21:29:20 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:46:19 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,7 +59,7 @@ void	ft_rra(t_benchmark *benchmark);
 void	ft_rrb(t_benchmark *benchmark);
 void	ft_rrr(t_benchmark *benchmark);
 int		ft_selection_sort(t_benchmark *benchmark);
-int		ft_buket_sort(t_benchmark *benchmark);
+int		ft_chunk_sort(t_benchmark *benchmark);
 int		ft_radix_sort(t_benchmark *benchmark);
 int		ft_printfe(char const *format, ...);
 void	ft_init_benchmark(t_benchmark *benchmark);

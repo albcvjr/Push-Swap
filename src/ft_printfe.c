@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printfe.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:45:41 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/23 23:05:18 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:02:50 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,11 +67,11 @@ static int	check_bounds(size_t start, char const *format, va_list args)
 	return (1);
 }
 
-/* 
+/*
 	Descripcion:
 		La funcion ft_printfe es como la funcion ft_printf pero en la
 		salida de errores.
-	
+
 	Args:
 		char const *format: formato del print
 		...: argumentos que le pasas
