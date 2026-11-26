@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   list_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/26 18:56:29 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/26 22:59:40 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -136,4 +136,26 @@ t_list	*ft_lstreduce(t_list *list, t_list *(*f)(t_list *, t_list *))
 		iter = iter->next;
 	}
 	return (ret);
+}
+
+/*
+	Descripcion:
+		Retorna 1 si el valor esta en la lista, sino, 0
+
+	Args:
+		t_list *list: lista
+		void *value: valor
+*/
+t_list	*ft_isinlst(t_list *list, void *value)
+{
+	t_list	*iter;
+
+	iter = list;
+	while (iter)
+	{
+		if (iter->content == value)
+			return (iter);
+		iter = iter->next;
+	}
+	return (NULL);
 }

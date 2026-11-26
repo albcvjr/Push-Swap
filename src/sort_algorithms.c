@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 18:47:47 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 23:46:34 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,9 +26,10 @@ int	ft_selection_sort(t_benchmark *benchmark)
 	t_list *min_node;
 	t_list *iter;
 
-	while (ft_lstsize(benchmark->stack_a) && ft_compute_disorder(benchmark->stack_a))
+	while (ft_lstsize(benchmark->stack_a) &&
+		ft_compute_disorder(benchmark->stack_a))
 	{
-		min_node = ft_lstreduce(benchmark->stack_a, min);
+		min_node = ft_lstreduce(benchmark->stack_a, ft_min);
 		iter = benchmark->stack_a;
 		while(iter != min_node)
 		{
@@ -55,7 +56,57 @@ int	ft_selection_sort(t_benchmark *benchmark)
 */
 int	ft_chunk_sort(t_benchmark *benchmark)
 {
+	t_list			*chunk;
+	t_list			*iter;
+	t_list			*min_node;
+	unsigned int	i;
 
+	while (benchmark->stack_a)
+	{
+		chunk = NULL;
+		i = 0;
+		while (i < ft_sqrt(ft_lstsize(benchmark->stack_a)))
+		{
+			iter = benchmark->stack_a;
+			min_node = NULL;
+			while (iter)
+			{
+				if (!ft_isinlst(chunk, iter) && (!min_node || (*(int *)iter->content < *(int *)min_node->content)))
+					min_node = iter;
+				iter = iter->next;
+			}
+			ft_lstadd_back(&chunk, ft_lstnew(min_node));
+			i++;
+		}
+		while (chunk)
+		{
+			iter = ft_isinlst(chunk, benchmark->stack_a);
+			if (iter)
+			{
+				ft_pb(benchmark);
+				ft_lstdelone(ft_pop_node(&chunk, iter), NULL);
+			}
+			else
+				ft_ra(benchmark);
+		}
+	}
+	iter = ft_lstreduce(benchmark->stack_b, ft_max);
+	i = 0;
+	while (benchmark->stack_b)
+	{
+		if (iter == benchmark->stack_b)
+		{
+			ft_pa(benchmark);
+			iter = ft_lstreduce(benchmark->stack_b, ft_max);
+			while (i--)
+				ft_rrb(benchmark);
+		}
+		else
+		{
+			ft_rb(benchmark);
+			i++;
+		}
+	}
 	return (1);
 }
 

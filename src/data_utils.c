@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   data_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 19:58:21 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/26 23:23:11 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -107,9 +107,23 @@ void	ft_update_indexes(t_benchmark *benchmark)
 		t_list *node1: nodo 1
 		t_list *node2: nodo 2
 */
-t_list	*min(t_list *node1, t_list *node2)
+t_list	*ft_min(t_list *node1, t_list *node2)
 {
 	if (*((int *)node1->content) < *((int *)node2->content))
+		return (node1);
+	return (node2);
+}
+/*
+	Descripcion:
+		devuelve el nodo maximo
+
+	Args:
+		t_list *node1: nodo 1
+		t_list *node2: nodo 2
+*/
+t_list	*ft_max(t_list *node1, t_list *node2)
+{
+	if (*((int *)node1->content) > *((int *)node2->content))
 		return (node1);
 	return (node2);
 }
