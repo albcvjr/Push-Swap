@@ -29,7 +29,7 @@ tests: $(TEST_RUN)
 
 $(TEST_DIR)/%: $(LIBFT)
 	@$(CC) $(CFLAGS) $@ $(addprefix $(SRC_DIR)/,$(filter-out main.c, $(SRC_FILES))) $(LIBFT) -o $(NAME)
-	@./$(NAME)
+	@valgrind ./$(NAME)
 
 $(LIBFT):
 	make -C $(LIBFT_DIR)
