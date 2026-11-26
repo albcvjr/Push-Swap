@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   front_last_utils.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:56 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 19:39:24 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 00:09:52 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
