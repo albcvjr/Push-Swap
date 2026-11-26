@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:35 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 20:25:26 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 18:03:22 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-
 void	ft_pa(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -39,7 +38,6 @@ void	ft_pa(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-
 void	ft_pb(t_benchmark *benchmark)
 {
 	t_list	*node;

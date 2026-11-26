@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:56 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 20:42:49 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 18:02:42 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-
 void	ft_ra(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -31,7 +30,7 @@ void	ft_ra(t_benchmark *benchmark)
 	benchmark->ra += 1;
 }
 
-/* 
+/*
 	Descripcion:
 		La funcion ft_rb mueve el nodo primero al nodo ultimo del 
 		benchmark->stack_b.
@@ -39,7 +38,6 @@ void	ft_ra(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-
 void	ft_rb(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -50,7 +48,7 @@ void	ft_rb(t_benchmark *benchmark)
 	benchmark->rb += 1;
 }
 
-/* 
+/*
 	Descripcion:
 		La funcion ft_rr mueve el nodo primero al nodo ultimo del 
 		benchmark->stack_a y benchmark->stack_b.
@@ -58,7 +56,6 @@ void	ft_rb(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-
 void	ft_rr(t_benchmark *benchmark)
 {
 	t_list	*node;
