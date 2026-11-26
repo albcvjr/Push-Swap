@@ -3,33 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printfe.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:45:41 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 18:02:50 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 18:56:56 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-static int	_number_size(size_t number)
-{
-	int	i;
-
-	i = 1;
-	while (number / 16 != 0)
-	{
-		number /= 16;
-		i++;
-	}
-	return (i);
-}
-
-static int	_ft_flag_t(size_t arg, int fd)
-{
-	ft_putsizet_map_fd(arg, "0123456789", fd);
-	return (_number_size(arg));
-}
 
 static int	_type_flag(va_list args, const char *format, int fd)
 {
@@ -49,8 +30,6 @@ static int	_type_flag(va_list args, const char *format, int fd)
 		return (ft_flag_x(va_arg(args, unsigned int), fd));
 	else if (*format == 'X')
 		return (ft_flag_xc(va_arg(args, unsigned int), fd));
-	else if (*format == 't')
-		return (_ft_flag_t(va_arg(args, size_t), fd));
 	else if (*format == '%')
 		return (ft_flag_c('%', fd));
 	else

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   front_last_utils.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:56 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 18:02:42 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 19:39:24 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 /*
 	Descripcion:
 		La funcion ft_ra mueve el nodo primero al nodo ultimo del 
-		benchmark->stack_a.
+		benchmark->index_a.
 
 	Args:
 		t_benchmark *benchmark: datos del benchmark
@@ -24,8 +24,8 @@ void	ft_ra(t_benchmark *benchmark)
 {
 	t_list	*node;
 
-	node = ft_pop_first(&benchmark->stack_a);
-	ft_lstadd_back(&benchmark->stack_a, node);
+	node = ft_pop_first(&benchmark->index_a);
+	ft_lstadd_back(&benchmark->index_a, node);
 	ft_printf("ra\n");
 	benchmark->ra += 1;
 }
@@ -33,7 +33,7 @@ void	ft_ra(t_benchmark *benchmark)
 /*
 	Descripcion:
 		La funcion ft_rb mueve el nodo primero al nodo ultimo del 
-		benchmark->stack_b.
+		benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: datos del benchmark
@@ -42,8 +42,8 @@ void	ft_rb(t_benchmark *benchmark)
 {
 	t_list	*node;
 
-	node = ft_pop_first(&benchmark->stack_b);
-	ft_lstadd_back(&benchmark->stack_b, node);
+	node = ft_pop_first(&benchmark->index_b);
+	ft_lstadd_back(&benchmark->index_b, node);
 	ft_printf("rb\n");
 	benchmark->rb += 1;
 }
@@ -51,7 +51,7 @@ void	ft_rb(t_benchmark *benchmark)
 /*
 	Descripcion:
 		La funcion ft_rr mueve el nodo primero al nodo ultimo del 
-		benchmark->stack_a y benchmark->stack_b.
+		benchmark->index_a y benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: datos del benchmark
@@ -60,10 +60,10 @@ void	ft_rr(t_benchmark *benchmark)
 {
 	t_list	*node;
 
-	node = ft_pop_first(&benchmark->stack_a);
-	ft_lstadd_back(&benchmark->stack_a, node);
-	node = ft_pop_first(&benchmark->stack_b);
-	ft_lstadd_back(&benchmark->stack_b, node);
+	node = ft_pop_first(&benchmark->index_a);
+	ft_lstadd_back(&benchmark->index_a, node);
+	node = ft_pop_first(&benchmark->index_b);
+	ft_lstadd_back(&benchmark->index_b, node);
 	ft_printf("rr\n");
 	benchmark->rr += 1;
 }

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   list_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/26 18:03:10 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/26 18:56:29 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,12 +89,12 @@ t_list	*ft_pop_first(t_list **list)
 	esta y comprobando, mediante comparacion de nodos, la cantidad de posiciones
 	incorrectas. El total, son todas las comparaciones que hace entre nodos.
 */
-size_t	ft_compute_disorder(t_list *list)
+unsigned int	ft_compute_disorder(t_list *list)
 {
-	size_t	mistakes;
-	size_t	total;
-	t_list	*node_i;
-	t_list	*node_j;
+	unsigned int	mistakes;
+	unsigned int	total;
+	t_list			*node_i;
+	t_list			*node_j;
 
 	if (list == NULL || list->next == NULL)
 		return (0);
