@@ -18,7 +18,7 @@ BONUS_DIR	= ./bonus
 BONUS_FILES	= benchmark_manager_bonus.c data_utils_bonus.c front_last_utils_bonus.c \
 			ft_printfe_bonus.c last_front_utils_bonus.c list_utils_bonus.c \
 			main_bonus.c push_utils_bonus.c str_utils_bonus.c swap_utils_bonus.c \
-			math_utils_bonus.c
+			math_utils_bonus.c get_next_line_utils_bonus.c get_next_line_bonus.c 
 BONUS_SRCS	= $(addprefix $(BONUS_DIR)/,$(BONUS_FILES))
 
 
