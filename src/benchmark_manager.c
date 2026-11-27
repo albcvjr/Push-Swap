@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:52:30 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 21:52:56 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,7 +91,6 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
 	ft_update_indexes(benchmark);
 	benchmark->disorder = ft_compute_disorder(benchmark->index_a);
-	ft_printf("Dis: %u", benchmark->disorder);
 	if (benchmark->strategy)
 		return ;
 	benchmark->strategy = "Adaptive";

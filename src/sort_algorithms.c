@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:36:03 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 21:58:39 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-int	ft_selection_sort(t_benchmark *benchmark)
+void	ft_selection_sort(t_benchmark *benchmark)
 {
 	t_list	*min_node;
 
@@ -37,7 +37,6 @@ int	ft_selection_sort(t_benchmark *benchmark)
 	{
 		ft_pa(benchmark);
 	}
-	return (1);
 }
 
 static void	_ft_bring_back(t_benchmark *benchmark)
@@ -67,35 +66,6 @@ static void	_ft_bring_back(t_benchmark *benchmark)
 	}
 }
 
-static int	_ft_getchunk(t_benchmark *benchmark, t_list **chunk)
-{
-	t_list			*min_node;
-	t_list			*iter;
-	t_list			*aux;
-	unsigned int	i;
-
-	i = 0;
-	while (i < ft_sqrt(ft_lstsize(benchmark->index_a)))
-	{
-		iter = benchmark->index_a;
-		min_node = NULL;
-		while (iter)
-		{
-			if (!ft_isinlst(*chunk, iter) && (!min_node || \
-				(*(unsigned int *)iter->content < \
-				*(unsigned int *)min_node->content)))
-				min_node = iter;
-			iter = iter->next;
-		}
-		aux = ft_lstnew(min_node);
-		if (!aux)
-			return (0);
-		ft_lstadd_back(chunk, aux);
-		i++;
-	}
-	return (1);
-}
-
 /*
 	Descripcion:
 		La funcion ft_chunk_sort ordena los datos de el benchmark->index_a
@@ -105,32 +75,33 @@ static int	_ft_getchunk(t_benchmark *benchmark, t_list **chunk)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-int	ft_chunk_sort(t_benchmark *benchmark)
+void	ft_chunk_sort(t_benchmark *benchmark)
 {
-	t_list			*chunk;
-	t_list			*iter;
+	unsigned int	sqrt;
+	unsigned int	i;
+	t_list			*end_node;
 
 	if (!ft_compute_disorder(benchmark->index_a))
-		return (1);
+		return ;
+	sqrt = ft_sqrt(ft_lstsize(benchmark->index_a));
+	i = 0;
 	while (benchmark->index_a)
 	{
-		chunk = NULL;
-		if (!_ft_getchunk(benchmark, &chunk))
-			return (ft_lstclear(chunk, NULL), 0);
-		while (chunk)
+		end_node = NULL;
+		i += sqrt;
+		while (benchmark->index_a != end_node)
 		{
-			iter = ft_isinlst(chunk, benchmark->index_a);
-			if (iter)
-			{
+			if (*(unsigned int *)benchmark->index_a->content < i)
 				ft_pb(benchmark);
-				ft_lstdelone(ft_pop_node(&chunk, iter), NULL);
-			}
 			else
+			{
+				if (!end_node)
+					end_node = benchmark->index_a;
 				ft_ra(benchmark);
+			}
 		}
 	}
 	_ft_bring_back(benchmark);
-	return (1);
 }
 
 /*
@@ -142,7 +113,7 @@ int	ft_chunk_sort(t_benchmark *benchmark)
 	Args:
 		t_benchmark *benchmark: datos del benchmark
 */
-int	ft_radix_sort(t_benchmark *benchmark)
+void	ft_radix_sort(t_benchmark *benchmark)
 {
 	t_list			*end_node;
 	unsigned int	mask;
@@ -167,5 +138,4 @@ int	ft_radix_sort(t_benchmark *benchmark)
 		while (benchmark->index_b)
 			ft_pa(benchmark);
 	}
-	return (1);
 }
