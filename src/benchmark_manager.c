@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 18:25:40 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 20:52:30 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 	{
 		benchmark->strategy = "Simple";
 		benchmark->complexety = "O(n²)";
-		benchmark->sort = ft_selection_sort;		
+		benchmark->sort = ft_selection_sort;
 	}
 	else if (ft_strncmp(arg, "--medium", ft_strlen("--medium") + 1) == 0)
 	{
@@ -90,16 +90,17 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
 	ft_update_indexes(benchmark);
-	benchmark->disorder = ft_compute_disorder(benchmark->stack_a);
+	benchmark->disorder = ft_compute_disorder(benchmark->index_a);
+	ft_printf("Dis: %u", benchmark->disorder);
 	if (benchmark->strategy)
 		return ;
 	benchmark->strategy = "Adaptive";
-	if (benchmark->disorder < 20)
+	if (benchmark->disorder < 2000)
 	{
 		benchmark->complexety = "O(n²)";
 		benchmark->sort = ft_selection_sort;
 	}
-	else if (benchmark->disorder < 50)
+	else if (benchmark->disorder < 5000)
 	{
 		benchmark->complexety = "O(n√n)";
 		benchmark->sort = ft_chunk_sort;

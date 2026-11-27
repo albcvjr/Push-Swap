@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:32:39 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/27 20:47:14 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,7 +67,7 @@ int	ft_chunk_sort(t_benchmark *benchmark)
 			while (iter)
 			{
 				if (!ft_isinlst(chunk, iter) && (!min_node || \
-					(*(int *)iter->content < *(int *)min_node->content)))
+					(*(unsigned int *)iter->content < *(unsigned int *)min_node->content)))
 					min_node = iter;
 				iter = iter->next;
 			}

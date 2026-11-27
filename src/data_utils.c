@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 18:22:07 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 20:45:47 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,38 +95,4 @@ void	ft_update_indexes(t_benchmark *benchmark)
 		aux_index = aux_index->next;
 		aux_data1 = aux_data1->next;
 	}
-}
-
-/*
-	Descripcion:
-		devuelve el nodo minimo
-
-	Args:
-		t_list *node1: nodo 1
-		t_list *node2: nodo 2
-*/
-t_list	*ft_min(t_list *ret, t_list *node)
-{
-	if (!ret)
-		return (node);
-	if (*((int *)ret->content) < *((int *)node->content))
-		return (ret);
-	return (node);
-}
-
-/*
-	Descripcion:
-		devuelve el nodo maximo
-
-	Args:
-		t_list *node1: nodo 1
-		t_list *node2: nodo 2
-*/
-t_list	*ft_max(t_list *ret, t_list *node)
-{
-	if (!ret)
-		return (node);
-	if (*((int *)ret->content) > *((int *)node->content))
-		return (ret);
-	return (node);
 }
