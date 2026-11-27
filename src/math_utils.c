@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 21:56:56 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/27 20:50:31 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 21:31:15 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,8 @@ unsigned int	ft_compute_disorder(t_list *list)
 		while (node_j)
 		{
 			total += 1;
-			if (*(unsigned int *)node_i->content > *(unsigned int *)node_j->content)
+			if (*(unsigned int *)node_i->content > \
+				*(unsigned int *)node_j->content)
 				mistakes += 1;
 			node_j = node_j->next;
 		}
