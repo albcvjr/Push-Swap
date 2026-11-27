@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 18:20:11 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 20:32:39 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -120,8 +120,27 @@ int	ft_chunk_sort(t_benchmark *benchmark)
 */
 int	ft_radix_sort(t_benchmark *benchmark)
 {
-	ft_pb(benchmark);
-	ft_pb(benchmark);
-	ft_pb(benchmark);
+	t_list			*end_node;
+	unsigned int	mask;
+
+	mask = 1;
+	while (ft_compute_disorder(benchmark->index_a))
+	{
+		end_node = NULL;
+		while (benchmark->index_a != end_node)
+		{
+			if (!(mask & *(unsigned int *)benchmark->index_a->content))
+				ft_pb(benchmark);
+			else
+			{
+				if (!end_node)
+					end_node = benchmark->index_a;
+				ft_ra(benchmark);
+			}
+		}
+		mask = mask<<1;
+		while (benchmark->index_b)
+			ft_pa(benchmark);
+	}
 	return (1);
 }
