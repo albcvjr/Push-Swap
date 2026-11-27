@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/26 18:47:47 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/27 17:36:23 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 /*
 	Descripcion:
-		La funcion ft_selection_sort ordena los datos de el benchmark->stack_a
-		en benchmark->stack_a usando benchmark->stack_b como apoyo,
+		La funcion ft_selection_sort ordena los datos de el benchmark->index_a
+		en benchmark->index_a usando benchmark->index_b como apoyo,
 		tiene una complegidad de O(n * n).
 
 	Args:
@@ -24,20 +24,15 @@
 int	ft_selection_sort(t_benchmark *benchmark)
 {
 	t_list *min_node;
-	t_list *iter;
 
-	while (ft_lstsize(benchmark->stack_a) && ft_compute_disorder(benchmark->stack_a))
+	while (ft_lstsize(benchmark->index_a) && ft_compute_disorder(benchmark->index_a))
 	{
-		min_node = ft_lstreduce(benchmark->stack_a, min);
-		iter = benchmark->stack_a;
-		while(iter != min_node)
-		{
-			iter = iter->next;
+		min_node = ft_lstreduce(benchmark->index_a, min);
+		while(benchmark->index_a != min_node)
 			ft_ra(benchmark);
-		}
 		ft_pb(benchmark);
 	}
-	while (ft_lstsize(benchmark->stack_b))
+	while (ft_lstsize(benchmark->index_b))
 	{
 		ft_pa(benchmark);
 	}
@@ -46,8 +41,8 @@ int	ft_selection_sort(t_benchmark *benchmark)
 
 /*
 	Descripcion:
-		La funcion ft_chunk_sort ordena los datos de el benchmark->stack_a
-		en benchmark->stack_a usando benchmark->stack_b como apoyo,
+		La funcion ft_chunk_sort ordena los datos de el benchmark->index_a
+		en benchmark->index_a usando benchmark->index_b como apoyo,
 		tiene una complegidad de O(n * sqrt(n)).
 
 	Args:
@@ -61,8 +56,8 @@ int	ft_chunk_sort(t_benchmark *benchmark)
 
 /*
 	Descripcion:
-		La funcion ft_radix_sort ordena los datos de el benchmark->stack_a
-		en benchmark->stack_a usando benchmark->stack_b como apoyo,
+		La funcion ft_radix_sort ordena los datos de el benchmark->index_a
+		en benchmark->index_a usando benchmark->index_b como apoyo,
 		tiene una complegidad de O(n log n).
 
 	Args:
