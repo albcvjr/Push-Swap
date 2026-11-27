@@ -8,7 +8,8 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 SRC_DIR	= ./src
 SRC_FILES	= benchmark_manager.c data_utils.c front_last_utils.c \
 			ft_printfe.c last_front_utils.c list_utils.c main.c \
-			push_utils.c sort_algorithms.c str_utils.c swap_utils.c
+			push_utils.c sort_algorithms.c str_utils.c swap_utils.c \
+			math_utils.c
 SRCS		= $(addprefix $(SRC_DIR)/,$(SRC_FILES))
 
 

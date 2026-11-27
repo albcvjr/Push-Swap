@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 17:36:23 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 18:20:11 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,12 +23,13 @@
 */
 int	ft_selection_sort(t_benchmark *benchmark)
 {
-	t_list *min_node;
+	t_list	*min_node;
 
-	while (ft_lstsize(benchmark->index_a) && ft_compute_disorder(benchmark->index_a))
+	while (ft_lstsize(benchmark->index_a) && \
+		ft_compute_disorder(benchmark->index_a))
 	{
-		min_node = ft_lstreduce(benchmark->index_a, min);
-		while(benchmark->index_a != min_node)
+		min_node = ft_lstreduce(benchmark->index_a, ft_min);
+		while (benchmark->index_a != min_node)
 			ft_ra(benchmark);
 		ft_pb(benchmark);
 	}
@@ -50,7 +51,61 @@ int	ft_selection_sort(t_benchmark *benchmark)
 */
 int	ft_chunk_sort(t_benchmark *benchmark)
 {
+	t_list			*chunk;
+	t_list			*iter;
+	t_list			*min_node;
+	unsigned int	i;
 
+	while (benchmark->index_a)
+	{
+		chunk = NULL;
+		i = 0;
+		while (i < ft_sqrt(ft_lstsize(benchmark->index_a)))
+		{
+			iter = benchmark->index_a;
+			min_node = NULL;
+			while (iter)
+			{
+				if (!ft_isinlst(chunk, iter) && (!min_node || \
+					(*(int *)iter->content < *(int *)min_node->content)))
+					min_node = iter;
+				iter = iter->next;
+			}
+			ft_lstadd_back(&chunk, ft_lstnew(min_node));
+			i++;
+		}
+		while (chunk)
+		{
+			iter = ft_isinlst(chunk, benchmark->index_a);
+			if (iter)
+			{
+				ft_pb(benchmark);
+				ft_lstdelone(ft_pop_node(&chunk, iter), NULL);
+			}
+			else
+				ft_ra(benchmark);
+		}
+	}
+	iter = ft_lstreduce(benchmark->index_b, ft_max);
+	i = 0;
+	while (benchmark->index_b)
+	{
+		if (iter == benchmark->index_b)
+		{
+			ft_pa(benchmark);
+			iter = ft_lstreduce(benchmark->index_b, ft_max);
+			while (i != 0)
+			{
+				ft_rrb(benchmark);
+				i--;
+			}
+		}
+		else
+		{
+			ft_rb(benchmark);
+			i++;
+		}
+	}
 	return (1);
 }
 

@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 20:28:25 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/24 21:11:21 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/27 18:15:24 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	main(int argc, char **argv)
 {
-	t_benchmark benchmark;
-	int i;
-	
+	t_benchmark	benchmark;
+	int			i;
+
 	ft_init_benchmark(&benchmark);
 	i = 1;
 	while (i < argc)
