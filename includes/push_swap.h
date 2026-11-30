@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:55:22 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:31:55 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define PUSH_SWAP_H
 
 # ifndef ERROR_MSG
-#  define ERROR_MSG "Error"
+#  define ERROR_MSG "Error\n"
 # endif
 
 # include "libft.h"
