@@ -6,14 +6,14 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 00:12:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:24:26 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 22:42:33 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
+	Description:
 		The function ft_strisint check if string is a positive number or 
 		negative.
 
