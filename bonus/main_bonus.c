@@ -3,33 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 22:21:26 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 20:52:36 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:10:28 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap_bunus.h"
+#include "push_swap_bonus.h"
 #include "get_next_line.h"
-
-static int	_ft_input(t_benchmark *benchmark)
-{
-	char	*input;
-
-	input = 0;
-	while (!input || (*input && *input != '\n'))
-	{
-		input = get_next_line(1);
-		if (!input || !_ft_cases(input, benchmark))
-		{
-			free(input);
-			return (ft_printfe(ERROR_MSG), 0);
-		}
-		free(input);
-	}
-	return (1);
-}
 
 static int	_ft_cases(char *input, t_benchmark *benchmark)
 {
@@ -57,6 +39,24 @@ static int	_ft_cases(char *input, t_benchmark *benchmark)
 		ft_rrr(benchmark);
 	else if (ft_strncmp(input, "\n", ft_strlen("\n") + 1))
 		return (0);
+	return (1);
+}
+
+static int	_ft_input(t_benchmark *benchmark)
+{
+	char	*input;
+
+	input = 0;
+	while (!input || (*input && *input != '\n'))
+	{
+		input = get_next_line(1);
+		if (!input || !_ft_cases(input, benchmark))
+		{
+			free(input);
+			return (ft_printfe(ERROR_MSG), 0);
+		}
+		free(input);
+	}
 	return (1);
 }
 
