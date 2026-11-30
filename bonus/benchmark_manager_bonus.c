@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 22:58:14 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:26:25 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,8 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 {
 	benchmark->stack_a = NULL;
 	benchmark->stack_b = NULL;
+	benchmark->index_a = NULL;
+	benchmark->index_b = NULL;
 }
 
 /*
@@ -34,10 +36,9 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 */
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
-	if (ft_strisint(arg))
-		ft_add_node(benchmark, arg);
-	else
+	if (!ft_strisint(arg))
 		return (0);
+	ft_add_node(benchmark, arg);
 	return (1);
 }
 
@@ -45,4 +46,6 @@ void	ft_clear_benchmark(t_benchmark *benchmark)
 {
 	ft_lstclear(&(benchmark->stack_a), free);
 	ft_lstclear(&(benchmark->stack_b), free);
+	ft_lstclear(&(benchmark->index_a), free);
+	ft_lstclear(&(benchmark->index_b), free);
 }

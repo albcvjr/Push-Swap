@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   push_swap_bunus.h                                  :+:      :+:    :+:   */
+/*   push_swap_bonus.h                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 23:16:14 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:54:23 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define PUSH_SWAP_BONUS_H
 
 # ifndef ERROR_MSG
-#  define ERROR_MSG "Error"
+#  define ERROR_MSG "Error\n"
 # endif
 
 # include "libft.h"
@@ -25,6 +25,8 @@ typedef struct s_benchmark
 	void			(*sort)(struct s_benchmark *);
 	t_list			*stack_a;
 	t_list			*stack_b;
+	t_list			*index_a;
+	t_list			*index_b;
 }	t_benchmark;
 
 t_list			*ft_pop_last(t_list **list);
