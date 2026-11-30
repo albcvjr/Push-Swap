@@ -6,33 +6,49 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 21:10:20 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/28 18:26:56 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 22:00:23 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
+static void	_ft_cases(t_benchmark *benchmark)
+{
+	if (ft_lstreduce(benchmark->index_a, ft_max) == benchmark->index_a && \
+		ft_lstreduce(benchmark->index_b, ft_min) == benchmark->index_b)
+		ft_rr(benchmark);
+	else if (ft_lstreduce(benchmark->index_a, ft_max) == benchmark->index_a)
+		ft_ra(benchmark);
+	else if (ft_lstreduce(benchmark->index_a, ft_max) != \
+		ft_lstlast(benchmark->index_a) && \
+		ft_lstreduce(benchmark->index_b, ft_min) != \
+		ft_lstlast(benchmark->index_b))
+		ft_rrr(benchmark);
+	else if (ft_lstreduce(benchmark->index_a, ft_max) != \
+		ft_lstlast(benchmark->index_a))
+		ft_rra(benchmark);
+	if (ft_lstreduce(benchmark->index_a, ft_min) != benchmark->index_a && \
+		ft_lstreduce(benchmark->index_b, ft_max) != benchmark->index_b)
+		ft_ss(benchmark);
+	else if (ft_lstreduce(benchmark->index_a, ft_min) != benchmark->index_a)
+		ft_sa(benchmark);
+	else if (ft_lstreduce(benchmark->index_b, ft_max) != benchmark->index_b)
+		ft_sb(benchmark);
+}
+
 void	ft_special_case(t_benchmark *benchmark)
 {
-	t_list			*node;
-	t_list			*min_node;
-	unsigned int	len;
-	unsigned int	i;
+	unsigned int	count;
 
-	min_node = ft_lstreduce(benchmark->index_a, ft_min);
-	len = ft_lstsize(benchmark->index_a);
-	node = benchmark->index_a;
-	i = 0;
-	while (node != min_node)
+	count = ft_lstsize(benchmark->index_a);
+	while (ft_lstsize(benchmark->index_b) < count / 2)
 	{
-		node = node->next;
-		i++;
+		if (*(unsigned int *)benchmark->index_a->content < count / 2)
+			ft_pb(benchmark);
+		else
+			ft_ra(benchmark);
 	}
-	if (i <= len - i && i != 0)
-		ft_ra(benchmark);
-	else
-		ft_rra(benchmark);
-	ft_pb(benchmark);
-	while (benchmark->stack_b->content)
+	_ft_cases(benchmark);
+	while (benchmark->index_b)
 		ft_pa(benchmark);
 }

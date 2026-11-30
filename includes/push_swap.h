@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:55:22 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:20:51 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,5 +77,6 @@ t_list			*ft_max(t_list *node1, t_list *node2);
 int				ft_add_node(t_benchmark *benchmark, char *arg);
 unsigned int	ft_sqrt(unsigned int number);
 t_list			*ft_isinlst(t_list *list, void *value);
+void			ft_special_case(t_benchmark *benchmark);
 
 #endif

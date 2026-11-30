@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   benchmark_manager.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 22:58:39 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:39:11 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,6 +109,10 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 		benchmark->complexety = "O(n log n)";
 		benchmark->sort = ft_radix_sort;
 	}
+	if (ft_lstsize(benchmark->index_a) < 6)
+		benchmark->sort = ft_special_case;
+
+	
 }
 
 /*
