@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 21:10:20 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/27 23:24:31 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/28 18:26:56 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ void	ft_special_case(t_benchmark *benchmark)
 {
 	t_list			*node;
 	t_list			*min_node;
-	t_list			*max_node;
 	unsigned int	len;
 	unsigned int	i;
 
@@ -34,6 +33,6 @@ void	ft_special_case(t_benchmark *benchmark)
 	else
 		ft_rra(benchmark);
 	ft_pb(benchmark);
-	while (benchmark->index_b->content)
+	while (benchmark->stack_b->content)
 		ft_pa(benchmark);
 }
