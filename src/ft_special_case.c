@@ -6,11 +6,20 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 21:10:20 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/30 22:00:23 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 23:24:37 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+/*
+	Description:
+		ft_cases is responsible for "manually" sorting cases where the list
+		of elements is less than 6.
+
+	Args:
+		t_benchmark *benchmark: data of benchmark
+*/
 
 static void	_ft_cases(t_benchmark *benchmark)
 {

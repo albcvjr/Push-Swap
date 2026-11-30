@@ -3,22 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   last_front_utils.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:57 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:14:31 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:25:21 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_rra mueve el ultimo nodo a la posicion del primer
-		nodo de benchmark->index_a.
+	Description:
+		The function ft_rra moves the last node to the position of the first
+		node in benchmark->index_a.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_rra(t_benchmark *benchmark)
 {
@@ -34,12 +34,12 @@ void	ft_rra(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_rrb mueve el nodo ultimo al nodo primero del 
-		benchmark->index_b.
+	Description:
+		The function ft_rrb moves the last node to the first node of
+		the benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_rrb(t_benchmark *benchmark)
 {
@@ -55,12 +55,11 @@ void	ft_rrb(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_rrr mueve el nodo ultimo al nodo primero del 
-		benchmark->index_a y benchmark->index_b.
-
+	Description:
+		The function ft_rrr moves the last node to the first node of
+		the benchmark->index_a and benchmark->index_b.
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_rrr(t_benchmark *benchmark)
 {

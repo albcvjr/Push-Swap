@@ -6,19 +6,19 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:23 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:22:53 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 22:49:07 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
+	Description:
 		The ft_sa function switch places of first and second node of
 		benchmark->index_a.
 
 	Args:
-		t_benchmark *benchmark: dates of benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_sa(t_benchmark *benchmark)
 {
@@ -37,12 +37,12 @@ void	ft_sa(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
+	Description:
 		The ft_sb function switch places of first and second node of
 		benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: dates of benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_sb(t_benchmark *benchmark)
 {
@@ -61,12 +61,12 @@ void	ft_sb(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
+	Description:
 		Function ft_ss switch places of first and second node of
 		benchmark->index_a and benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: dates of benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_ss(t_benchmark *benchmark)
 {

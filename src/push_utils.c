@@ -3,22 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   push_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:35 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:14:59 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:02:03 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_pa mueve de el nodo primero de
-		benchmark->index_a al benchmark->index_b.
+	Description:
+		The function ft_pa move from the first node of
+		benchmark->index_a to benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_pa(t_benchmark *benchmark)
 {
@@ -31,12 +31,12 @@ void	ft_pa(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_pb mueve de el nodo primero de
-		benchmark->index_b al benchmark->index_a.
+	Description:
+		The function ft_pb move from the first node of
+		benchmark->index_a to benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_pb(t_benchmark *benchmark)
 {

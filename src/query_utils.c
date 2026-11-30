@@ -3,22 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   query_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 20:45:49 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:47:59 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:54:07 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		devuelve el nodo minimo
+	Description:
+		Return the minimum node
 
 	Args:
-		t_list *node1: nodo 1
-		t_list *node2: nodo 2
+		t_list *node1: node 1
+		t_list *node2: node 2
 */
 t_list	*ft_min(t_list *ret, t_list *node)
 {
@@ -30,12 +30,12 @@ t_list	*ft_min(t_list *ret, t_list *node)
 }
 
 /*
-	Descripcion:
-		devuelve el nodo maximo
+	Description:
+		Return the maximum node
 
 	Args:
-		t_list *node1: nodo 1
-		t_list *node2: nodo 2
+		t_list *node1: node 1
+		t_list *node2: node 2
 */
 t_list	*ft_max(t_list *ret, t_list *node)
 {
