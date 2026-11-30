@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 21:39:11 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 22:03:00 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -111,8 +111,6 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 	}
 	if (ft_lstsize(benchmark->index_a) < 6)
 		benchmark->sort = ft_special_case;
-
-	
 }
 
 /*
