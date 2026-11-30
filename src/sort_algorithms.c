@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:52:38 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 23:57:21 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,8 +24,9 @@ void	ft_selection_sort(t_benchmark *benchmark)
 {
 	t_list	*min_node;
 
-	while (ft_lstsize(benchmark->index_a) && \
-		ft_compute_disorder(benchmark->index_a))
+	if (!ft_compute_disorder(benchmark->index_a))
+		return ;
+	while (ft_lstsize(benchmark->index_a))
 	{
 		min_node = ft_lstreduce(benchmark->index_a, ft_min);
 		while (benchmark->index_a != min_node)
