@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 22:21:26 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:13:31 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 22:23:35 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,9 +64,10 @@ int	main(int argc, char **argv)
 {
 	t_benchmark	benchmark;
 	int			i;
+
 	ft_init_benchmark(&benchmark);
-	i = 1;
-	while (i++ < argc)
+	i = 0;
+	while (++i < argc)
 	{
 		if (!ft_update_benchmark(argv[i], &benchmark))
 		{
@@ -74,7 +75,6 @@ int	main(int argc, char **argv)
 			return (ft_printfe(ERROR_MSG), 1);
 		}
 	}
-	ft_printf("hola");
 	ft_update_indexes(&benchmark);
 	if (!_ft_input(&benchmark))
 		return (ft_clear_benchmark(&benchmark), 0);
