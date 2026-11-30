@@ -3,23 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:58:39 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:52:38 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_selection_sort ordena los datos de el benchmark->index_a
-		en benchmark->index_a usando benchmark->index_b como apoyo,
-		tiene una complegidad de O(n * n).
+	Description:
+		The function ft_selection_sort, sorts the data of benchmark->index_a
+		using benchmark->index_b. Has a complexity of O(n * n).
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_selection_sort(t_benchmark *benchmark)
 {
@@ -67,13 +66,13 @@ static void	_ft_bring_back(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_chunk_sort ordena los datos de el benchmark->index_a
-		en benchmark->index_a usando benchmark->index_b como apoyo,
-		tiene una complegidad de O(n * sqrt(n)).
+	Description:
+		The function ft_chunk_sort, sorts the data in benchmark->index_a
+		using benchmark->index_b as auxiliary.
+		It has a complexity of O(n * sqrt(n)).
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_chunk_sort(t_benchmark *benchmark)
 {
@@ -105,13 +104,13 @@ void	ft_chunk_sort(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_radix_sort ordena los datos de el benchmark->index_a
-		en benchmark->index_a usando benchmark->index_b como apoyo,
-		tiene una complegidad de O(n log n).
+	Description:
+		The function ft_radix_sort, sorts data in benchmark->index_a
+		using benchmark->index_b as auxiliarity.
+		It has a complexity of O(n log n).
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_radix_sort(t_benchmark *benchmark)
 {

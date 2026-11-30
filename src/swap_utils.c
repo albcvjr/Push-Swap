@@ -3,22 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   swap_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:23 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 21:15:41 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:49:07 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_sa cambia de lugar el primero y segundo nodo de
+	Description:
+		The ft_sa function switch places of first and second node of
 		benchmark->index_a.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_sa(t_benchmark *benchmark)
 {
@@ -37,12 +37,12 @@ void	ft_sa(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_sb cambia de lugar el primero y segundo nodo de
+	Description:
+		The ft_sb function switch places of first and second node of
 		benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_sb(t_benchmark *benchmark)
 {
@@ -61,12 +61,12 @@ void	ft_sb(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_ss cambia de lugar el primero y segundo nodo de
-		benchmark->index_a y benchmark->index_b.
+	Description:
+		Function ft_ss switch places of first and second node of
+		benchmark->index_a and benchmark->index_b.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_ss(t_benchmark *benchmark)
 {

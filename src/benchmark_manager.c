@@ -3,21 +3,20 @@
 /*                                                        :::      ::::::::   */
 /*   benchmark_manager.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 22:58:39 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:31:45 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_init_benchmark inicializa los datos del benchmark.
-
+	Description:
+		The function ft_init_benchmark initializes the benchmark data.
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_init_benchmark(t_benchmark *benchmark)
 {
@@ -44,11 +43,10 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_update_benchmark actualiza flags del benchmark.
-
+	Description:
+		The function ft_update_benchmark updates benchmark flags.
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
@@ -80,12 +78,12 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		La funcion ft_calculate_benchmark sececciona la estrategia
-		si no hay flags.
+	Description:
+		The ft_calculate_benchmark function selects the strategy if no flags
+		are present.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
@@ -109,14 +107,16 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 		benchmark->complexety = "O(n log n)";
 		benchmark->sort = ft_radix_sort;
 	}
+	if (ft_lstsize(benchmark->index_a) < 6)
+		benchmark->sort = ft_special_case;
 }
 
 /*
-	Descripcion:
-		La funcion ft_print_benchmark mprime los datos del benchmark.
+	Description:
+		The ft_print_benchmark function prints the benchmark data.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
+		t_benchmark *benchmark: data of benchmark
 */
 void	ft_print_benchmark(t_benchmark *benchmark)
 {

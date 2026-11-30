@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   data_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:45:47 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:27:57 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,12 +50,13 @@ static int	_ft_add_node_index(t_benchmark *benchmark)
 }
 
 /*
-	Descripcion:
-		mete un nodo con el valor entero "arg" a el stack_a de el benchmark
+	Description:
+		Insert a node with the integer value "arg" into the benchmark's
+		stack_a.
 
 	Args:
-		t_benchmark *benchmark: datos del benchmark
-		char *arg: valor a meter
+		t_benchmark *benchmark: data of benchmark
+		char *arg: value to put
 */
 int	ft_add_node(t_benchmark *benchmark, char *arg)
 {

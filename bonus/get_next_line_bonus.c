@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   get_next_line.c                                    :+:      :+:    :+:   */
+/*   get_next_line_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 19:53:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 22:38:11 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:51:36 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,8 @@ static int	_ft_add_new_line(char **str, t_fd_data *fdd)
 	next_new_line = ft_gnl_memchr(fdd->b + (fdd->s), '\n', fdd->e - fdd->s);
 	if (next_new_line)
 	{
-		ret2 = ft_gnl_substr(fdd->b + fdd->s, next_new_line - fdd->b - fdd->s + 1);
+		ret2 = ft_gnl_substr(fdd->b + fdd->s, \
+			next_new_line - fdd->b - fdd->s + 1);
 		if (!ret2)
 		{
 			free(*str);

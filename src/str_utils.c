@@ -3,22 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   str_utils.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 00:12:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:45:21 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:42:33 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 /*
-	Descripcion:
-		La funcion ft_strisint cumprueba que una string es un numero entero 
-		positivo o negativo.
+	Description:
+		The function ft_strisint check if string is a positive number or 
+		negative.
 
 	Args:
-		char *str: el string a comprobar
+		char *str: the string to check
 */
 int	ft_strisint(char *str)
 {
