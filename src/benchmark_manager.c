@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   benchmark_manager.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:03:00 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 23:53:13 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,9 +72,7 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 	}
 	else if (ft_strncmp(arg, "--bench", ft_strlen("--bench") + 1) == 0)
 		benchmark->show_benchmark = 1;
-	else if (ft_strisint(arg))
-		ft_add_node(benchmark, arg);
-	else
+	else if (!ft_strisint(arg) || !ft_add_node(benchmark, arg))
 		return (0);
 	return (1);
 }

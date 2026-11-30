@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   list_utils.c                                       :+:      :+:    :+:   */
+/*   list_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/27 20:42:24 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:38:08 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -120,7 +120,7 @@ t_list	*ft_isinlst(t_list *list, void *value)
 	iter = list;
 	while (iter)
 	{
-		if (iter->content == value)
+		if (*(int *)iter->content == *(int *)value)
 			return (iter);
 		iter = iter->next;
 	}

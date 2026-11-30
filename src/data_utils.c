@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 20:45:47 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:53:35 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,8 @@ int	ft_add_node(t_benchmark *benchmark, char *arg)
 		return (0);
 	node = ft_lstnew(data);
 	if (!node)
+		return (free(data), 0);
+	if (ft_isinlst(benchmark->stack_a, data))
 		return (free(data), 0);
 	ft_lstadd_back(&(benchmark->stack_a), node);
 	if (!_ft_add_node_index(benchmark))

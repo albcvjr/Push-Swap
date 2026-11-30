@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 22:21:26 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:34:32 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/11/30 23:30:27 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,7 +86,7 @@ int	main(int argc, char **argv)
 		return (ft_clear_benchmark(&benchmark), 0);
 	if (!ft_compute_disorder(benchmark.index_a) && \
 		!ft_lstsize(benchmark.index_b))
-		ft_printf("OK");
+		ft_printf(OK_MSG);
 	else
 		ft_printfe(ERROR_MSG);
 	ft_clear_benchmark(&benchmark);
