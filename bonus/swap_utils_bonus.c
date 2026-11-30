@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   swap_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:23 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/27 22:56:16 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:28:08 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,8 +53,6 @@ void	ft_sb(t_benchmark *benchmark)
 		n2 = ft_pop_first(&benchmark->index_b);
 		ft_lstadd_front(&benchmark->index_b, n1);
 		ft_lstadd_front(&benchmark->index_b, n2);
-		ft_printf("sb\n");
-		benchmark->sb += 1;
 	}
 }
 
@@ -79,6 +77,4 @@ void	ft_ss(t_benchmark *benchmark)
 	n2 = ft_pop_first(&benchmark->index_b);
 	ft_lstadd_front(&benchmark->index_b, n1);
 	ft_lstadd_front(&benchmark->index_b, n2);
-	ft_printf("ss\n");
-	benchmark->ss += 1;
 }

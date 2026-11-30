@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 22:21:26 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:23:35 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:34:32 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,17 +46,23 @@ static int	_ft_input(t_benchmark *benchmark)
 {
 	char	*input;
 
-	input = 0;
-	while (!input || (*input && *input != '\n'))
+	input = get_next_line(1);
+	if (!input || !_ft_cases(input, benchmark))
 	{
+		free(input);
+		return (ft_printfe(ERROR_MSG), 0);
+	}
+	while (input && *input && *input != '\n')
+	{
+		free(input);
 		input = get_next_line(1);
 		if (!input || !_ft_cases(input, benchmark))
 		{
 			free(input);
 			return (ft_printfe(ERROR_MSG), 0);
 		}
-		free(input);
 	}
+	free(input);
 	return (1);
 }
 
