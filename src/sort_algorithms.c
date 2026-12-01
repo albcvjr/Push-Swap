@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_algorithms.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 02:28:11 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:26:41 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,19 @@
 
 /*
 	Description:
-		The function 'ft_selection_sort', sorts the data of benchmark->index_a
+		The function ft_selection_sort, sorts the data of benchmark->index_a
 		using benchmark->index_b. Has a complexity of O(n * n).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
-
 void	ft_selection_sort(t_benchmark *benchmark)
 {
 	t_list	*min_node;
 
-	while (ft_lstsize(benchmark->index_a) && \
-		ft_compute_disorder(benchmark->index_a))
+	if (!ft_compute_disorder(benchmark->index_a))
+		return ;
+	while (ft_lstsize(benchmark->index_a))
 	{
 		min_node = ft_lstreduce(benchmark->index_a, ft_min);
 		while (benchmark->index_a != min_node)
@@ -38,15 +38,6 @@ void	ft_selection_sort(t_benchmark *benchmark)
 		ft_pa(benchmark);
 	}
 }
-
-/*
-	Description:
-		Moves the elements from stack_b back to stack_a in ascending order
-		by repeatedly bringing the largest remaining index to the top.
-
-	Args:
-		t_benchmark *benchmark: benchmark containing both stacks
-*/
 
 static void	_ft_bring_back(t_benchmark *benchmark)
 {
@@ -77,13 +68,13 @@ static void	_ft_bring_back(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function 'ft_chunk_sort', sorts the data in benchmark->index_a
-		using benchmark->index_b as auxiliary. Complexity of O(n * sqrt(n)).
+		The function ft_chunk_sort, sorts the data in benchmark->index_a
+		using benchmark->index_b as auxiliary.
+		It has a complexity of O(n * sqrt(n)).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
-
 void	ft_chunk_sort(t_benchmark *benchmark)
 {
 	unsigned int	sqrt;
@@ -115,14 +106,13 @@ void	ft_chunk_sort(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function 'ft_radix_sort', sorts data in benchmark->index_a
+		The function ft_radix_sort, sorts data in benchmark->index_a
 		using benchmark->index_b as auxiliarity.
 		It has a complexity of O(n log n).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
-
 void	ft_radix_sort(t_benchmark *benchmark)
 {
 	t_list			*end_node;

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   list_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 23:36:05 by acuevas           #+#    #+#             */
-/*   Updated: 2026/12/01 18:09:50 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:22:19 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -120,7 +120,7 @@ t_list	*ft_isinlst(t_list *list, void *value)
 	iter = list;
 	while (iter)
 	{
-		if (iter->content == value)
+		if (*(unsigned int *)iter->content == *(unsigned int *)value)
 			return (iter);
 		iter = iter->next;
 	}

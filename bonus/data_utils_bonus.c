@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   data_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:10:15 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:23:54 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,6 +65,8 @@ int	ft_add_node(t_benchmark *benchmark, char *arg)
 	data = _ft_create_value_data(ft_atoi(arg));
 	if (!data)
 		return (0);
+	if (ft_isinlst(benchmark->stack_a, data))
+		return (free(data), 0);
 	node = ft_lstnew(data);
 	if (!node)
 		return (free(data), 0);
