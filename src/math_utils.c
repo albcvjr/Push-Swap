@@ -6,11 +6,19 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 21:56:56 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/30 23:04:38 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 02:29:38 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+/*
+	Description:
+		Returns the integer square root of the given number, rounded down.
+
+	Args:
+		unsigned int number: value whose square root is calculated
+*/
 
 unsigned int	ft_sqrt(unsigned int number)
 {
@@ -23,12 +31,15 @@ unsigned int	ft_sqrt(unsigned int number)
 }
 
 /*
-	The compute_disorder function takes a t_list pointer (a list) as input
-	and returns an integer. It calculates the disorder of the given list by
-	traversing it and determining the number of incorrect positions through
-	the comparison of nodes. The total value represents the sum of all
-	comparisons performed between the nodes.
+	Description:
+		Calculates the disorder of the given list by traversing it and
+		determining the number of incorrect positions through the comparison
+		of nodes. The total value represents the sum of all comparisons
+		performed between the nodes.
+	Args:
+		t_list *list: A list
 */
+
 unsigned int	ft_compute_disorder(t_list *list)
 {
 	unsigned int	mistakes;

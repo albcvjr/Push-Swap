@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 21:10:20 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/30 23:24:37 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 03:09:18 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 /*
 	Description:
-		ft_cases is responsible for "manually" sorting cases where the list
-		of elements is less than 6.
+		'ft_special_case' is responsible for "manually" sorting cases where
+		the list of elements is less than 6.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
@@ -44,6 +44,15 @@ static void	_ft_cases(t_benchmark *benchmark)
 	else if (ft_lstreduce(benchmark->index_b, ft_max) != benchmark->index_b)
 		ft_sb(benchmark);
 }
+
+/*
+	Description:
+		Sorts small inputs by splitting their indexes between both stacks,
+		applying a short sequence of swaps and rotations, then restoring them.
+
+	Args:
+		t_benchmark *benchmark: data of benchmark
+*/
 
 void	ft_special_case(t_benchmark *benchmark)
 {

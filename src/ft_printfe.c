@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:45:41 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:24:22 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 01:50:48 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,6 +55,7 @@ static int	check_bounds(size_t start, char const *format, va_list args)
 		char const *format: format of print
 		...: arguments passed
 */
+
 int	ft_printfe(char const *format, ...)
 {
 	va_list		args;

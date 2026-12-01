@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:31:45 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 03:08:53 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,11 @@
 
 /*
 	Description:
-		The function ft_init_benchmark initializes the benchmark data.
+		The function 'ft_init_benchmark' initializes the benchmark data.
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_init_benchmark(t_benchmark *benchmark)
 {
 	benchmark->sort = NULL;
@@ -44,10 +45,11 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function ft_update_benchmark updates benchmark flags.
+		The function 'ft_update_benchmark' updates benchmark flags.
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
 	if (ft_strncmp(arg, "--simple", ft_strlen("--simple") + 1) == 0)
@@ -79,12 +81,13 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 
 /*
 	Description:
-		The ft_calculate_benchmark function selects the strategy if no flags
+		The 'ft_calculate_benchmark' function selects the strategy if no flags
 		are present.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_calculate_benchmark(t_benchmark *benchmark)
 {
 	ft_update_indexes(benchmark);
@@ -113,11 +116,12 @@ void	ft_calculate_benchmark(t_benchmark *benchmark)
 
 /*
 	Description:
-		The ft_print_benchmark function prints the benchmark data.
+		The 'ft_print_benchmark' function prints the benchmark data.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_print_benchmark(t_benchmark *benchmark)
 {
 	char	decimals[3];
@@ -140,6 +144,14 @@ void	ft_print_benchmark(t_benchmark *benchmark)
 		rrb:    %u    rrr:    %u\n", benchmark->ra, benchmark->rb,
 		benchmark->rr, benchmark->rra, benchmark->rrb, benchmark->rrr);
 }
+
+/*
+	Description:
+		Frees the value and index lists owned by the benchmark.
+
+	Args:
+		t_benchmark *benchmark: benchmark whose lists are released
+*/
 
 void	ft_clear_benchmark(t_benchmark *benchmark)
 {

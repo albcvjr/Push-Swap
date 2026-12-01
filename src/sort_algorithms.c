@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:46:40 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:52:38 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 02:28:11 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,13 @@
 
 /*
 	Description:
-		The function ft_selection_sort, sorts the data of benchmark->index_a
+		The function 'ft_selection_sort', sorts the data of benchmark->index_a
 		using benchmark->index_b. Has a complexity of O(n * n).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_selection_sort(t_benchmark *benchmark)
 {
 	t_list	*min_node;
@@ -37,6 +38,15 @@ void	ft_selection_sort(t_benchmark *benchmark)
 		ft_pa(benchmark);
 	}
 }
+
+/*
+	Description:
+		Moves the elements from stack_b back to stack_a in ascending order
+		by repeatedly bringing the largest remaining index to the top.
+
+	Args:
+		t_benchmark *benchmark: benchmark containing both stacks
+*/
 
 static void	_ft_bring_back(t_benchmark *benchmark)
 {
@@ -67,13 +77,13 @@ static void	_ft_bring_back(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function ft_chunk_sort, sorts the data in benchmark->index_a
-		using benchmark->index_b as auxiliary.
-		It has a complexity of O(n * sqrt(n)).
+		The function 'ft_chunk_sort', sorts the data in benchmark->index_a
+		using benchmark->index_b as auxiliary. Complexity of O(n * sqrt(n)).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_chunk_sort(t_benchmark *benchmark)
 {
 	unsigned int	sqrt;
@@ -105,13 +115,14 @@ void	ft_chunk_sort(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function ft_radix_sort, sorts data in benchmark->index_a
+		The function 'ft_radix_sort', sorts data in benchmark->index_a
 		using benchmark->index_b as auxiliarity.
 		It has a complexity of O(n log n).
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_radix_sort(t_benchmark *benchmark)
 {
 	t_list			*end_node;

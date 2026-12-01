@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:27:57 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 03:02:06 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,6 +58,7 @@ static int	_ft_add_node_index(t_benchmark *benchmark)
 		t_benchmark *benchmark: data of benchmark
 		char *arg: value to put
 */
+
 int	ft_add_node(t_benchmark *benchmark, char *arg)
 {
 	int		*data;
@@ -74,6 +75,15 @@ int	ft_add_node(t_benchmark *benchmark, char *arg)
 		return (free(data), 0);
 	return (1);
 }
+
+/*
+	Description:
+		Assigns each value its rank in the sorted input, storing the ranks
+		in index_a while preserving the original stack order.
+
+	Args:
+		t_benchmark *benchmark: benchmark whose index list is updated
+*/
 
 void	ft_update_indexes(t_benchmark *benchmark)
 {
