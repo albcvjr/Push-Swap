@@ -137,13 +137,31 @@ Proyecto realizado en pareja. El historial y las cabeceras muestran aportaciones
 | Login | Áreas principales reflejadas en el repositorio |
 |---|---|
 | `acuevas` | Operaciones y utilidades de listas, cálculo del desorden, estrategias y pruebas de apoyo. |
-| `dbenjume` | Estructura inicial, parser y gestión de argumentos, benchmark, selección de estrategia y utilidades. |
+| `dbenjume` | Estructura inicial, parser y gestión de argumentos, benchmark, selección de estrategia, utilidades e implementacion de la parte bonus. |
 
 ## Recursos
 
 - Subject de Push_swap de 42: referencia de las operaciones permitidas y los requisitos del proyecto.
 - Documentación de C y de las operaciones de listas enlazadas.
 - Baraja de cartas: recurso práctico para visualizar el orden relativo de los elementos y las pasadas de radix.
+
+## Bonus: checker
+
+El bonus incluye el programa `checker`, que recibe los valores iniciales del stack `a` y lee por la entrada estándar las operaciones que debe ejecutar. Al terminar, comprueba si `a` está ordenado y `b` está vacío.
+
+Compila el checker con:
+
+```sh
+make bonus
+```
+
+Ejemplo de uso, enviando las operaciones generadas por `push_swap` al checker:
+
+```sh
+./push_swap 4 2 7 1 3 | ./checker 4 2 7 1 3
+```
+
+El checker reconoce las once operaciones de Push_swap (`sa`, `sb`, `ss`, `pa`, `pb`, `ra`, `rb`, `rr`, `rra`, `rrb` y `rrr`), las aplica en orden y muestra `OK` cuando el stack queda ordenado y `b` vacío. Si recibe una instrucción no válida, muestra un error.
 
 ### Uso de inteligencia artificial
 
