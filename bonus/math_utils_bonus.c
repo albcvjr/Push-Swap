@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   math_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 21:56:56 by acuevas           #+#    #+#             */
-/*   Updated: 2026/12/01 18:09:46 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:39:05 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,12 +22,6 @@ unsigned int	ft_sqrt(unsigned int number)
 	return (nb - 1);
 }
 
-/*
-	La funcion compute_disorder, recibe un puntero t_list (una lista) y devuelve
-	un numero entero. Calcula el desorden de la lista recibida, recorriendo
-	esta y comprobando, mediante comparacion de nodos, la cantidad de posiciones
-	incorrectas. El total, son todas las comparaciones que hace entre nodos.
-*/
 unsigned int	ft_compute_disorder(t_list *list)
 {
 	unsigned int	mistakes;

@@ -3,23 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   last_front_utils_bonus.c                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:57 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:09:54 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:38:23 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 
-/*
-	Descripcion:
-		La funcion ft_rra mueve el ultimo nodo a la posicion del primer
-		nodo de benchmark->index_a.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_rra(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -31,14 +23,6 @@ void	ft_rra(t_benchmark *benchmark)
 	}
 }
 
-/*
-	Descripcion:
-		La funcion ft_rrb mueve el nodo ultimo al nodo primero del 
-		benchmark->index_b.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_rrb(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -50,14 +34,6 @@ void	ft_rrb(t_benchmark *benchmark)
 	}
 }
 
-/*
-	Descripcion:
-		La funcion ft_rrr mueve el nodo ultimo al nodo primero del 
-		benchmark->index_a y benchmark->index_b.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_rrr(t_benchmark *benchmark)
 {
 	t_list	*node;

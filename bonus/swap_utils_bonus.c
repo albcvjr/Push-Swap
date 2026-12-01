@@ -3,23 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   swap_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:23 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:09:38 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:39:32 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 
-/*
-	Descripcion:
-		La funcion ft_sa cambia de lugar el primero y segundo nodo de
-		benchmark->index_a.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_sa(t_benchmark *benchmark)
 {
 	t_list	*n1;
@@ -34,14 +26,6 @@ void	ft_sa(t_benchmark *benchmark)
 	}
 }
 
-/*
-	Descripcion:
-		La funcion ft_sb cambia de lugar el primero y segundo nodo de
-		benchmark->index_b.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_sb(t_benchmark *benchmark)
 {
 	t_list	*n1;
@@ -56,14 +40,6 @@ void	ft_sb(t_benchmark *benchmark)
 	}
 }
 
-/*
-	Descripcion:
-		La funcion ft_ss cambia de lugar el primero y segundo nodo de
-		benchmark->index_a y benchmark->index_b.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_ss(t_benchmark *benchmark)
 {
 	t_list	*n1;

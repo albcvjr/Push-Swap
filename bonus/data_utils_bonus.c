@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:23:54 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:37:47 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,14 +49,6 @@ static int	_ft_add_node_index(t_benchmark *benchmark)
 	return (1);
 }
 
-/*
-	Descripcion:
-		mete un nodo con el valor entero "arg" a el stack_a de el benchmark
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-		char *arg: valor a meter
-*/
 int	ft_add_node(t_benchmark *benchmark, char *arg)
 {
 	int		*data;

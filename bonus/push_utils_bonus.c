@@ -3,23 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   push_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:35 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:09:42 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 18:39:13 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 
-/*
-	Descripcion:
-		La funcion ft_pa mueve de el nodo primero de
-		benchmark->index_a al benchmark->index_b.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_pa(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -28,14 +20,6 @@ void	ft_pa(t_benchmark *benchmark)
 	ft_lstadd_front(&benchmark->index_a, node);
 }
 
-/*
-	Descripcion:
-		La funcion ft_pb mueve de el nodo primero de
-		benchmark->index_b al benchmark->index_a.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_pb(t_benchmark *benchmark)
 {
 	t_list	*node;

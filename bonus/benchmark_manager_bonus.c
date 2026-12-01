@@ -6,19 +6,12 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:24:48 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:37:39 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 
-/*
-	Descripcion:
-		La funcion ft_init_benchmark inicializa los datos del benchmark.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 void	ft_init_benchmark(t_benchmark *benchmark)
 {
 	benchmark->stack_a = NULL;
@@ -27,13 +20,6 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 	benchmark->index_b = NULL;
 }
 
-/*
-	Descripcion:
-		La funcion ft_update_benchmark actualiza flags del benchmark.
-
-	Args:
-		t_benchmark *benchmark: datos del benchmark
-*/
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
 	if (!ft_strisint(arg) || !ft_add_node(benchmark, arg))
