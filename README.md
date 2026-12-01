@@ -128,7 +128,7 @@ Las siguientes tablas describen las funciones propias del proyecto declaradas en
 | `ft_print_benchmark` | `void ft_print_benchmark(t_benchmark *benchmark)` | Imprime el desorden, la estrategia, el total y el desglose de operaciones. |
 | `ft_clear_benchmark` | `void ft_clear_benchmark(t_benchmark *benchmark)` | Libera las listas de valores e índices asociadas al benchmark. |
 | `ft_strisint` | `int ft_strisint(char *str)` | Comprueba si la cadena coincide con la representación decimal de un entero. |
-| `ft_printfe` | `int ft_printfe(char const *format, ...)` | Imprime texto con formato; los especificadores admitidos se implementan en `ft_printf`. |
+| `ft_printfe` | `int ft_printfe(char const *format, ...)` | Imprime texto con formato en la salida de errores. |
 
 ## Contribuciones
 
@@ -158,10 +158,29 @@ make bonus
 Ejemplo de uso, enviando las operaciones generadas por `push_swap` al checker:
 
 ```sh
-./push_swap 4 2 7 1 3 | ./checker 4 2 7 1 3
+./push_swap 4 2 7 1 3
+Out:
+	ra
+	pb
+	ra
+	pb
+	sb
+	pa
+	pa
+./checker 4 2 7 1 3
+IN:
+	ra
+	pb
+	ra
+	pb
+	sb
+	pa
+	pa
+Out:
+	OK
 ```
 
-El checker reconoce las once operaciones de Push_swap (`sa`, `sb`, `ss`, `pa`, `pb`, `ra`, `rb`, `rr`, `rra`, `rrb` y `rrr`), las aplica en orden y muestra `OK` cuando el stack queda ordenado y `b` vacío. Si recibe una instrucción no válida, muestra un error.
+El checker reconoce las once operaciones de Push_swap (`sa`, `sb`, `ss`, `pa`, `pb`, `ra`, `rb`, `rr`, `rra`, `rrb` y `rrr`), las aplica en orden y muestra `OK` cuando el stack `a` queda ordenado. Si recibe una instrucción no válida, muestra un error.
 
 ### Uso de inteligencia artificial
 
