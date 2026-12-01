@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   math_utils_bonus.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 21:56:56 by acuevas           #+#    #+#             */
-/*   Updated: 2026/11/27 23:00:02 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:09:46 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "push_swap_bonus.h"
 
 unsigned int	ft_sqrt(unsigned int number)
 {
