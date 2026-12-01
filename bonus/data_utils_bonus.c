@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 20:04:22 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:37:47 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:02:16 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,17 +34,21 @@ static unsigned int	*_ft_create_value_index(unsigned int data)
 	return (ret);
 }
 
-static int	_ft_add_node_index(t_benchmark *benchmark)
+static int	_ft_add_node_index(t_benchmark *benchmark, int *data)
 {
-	unsigned int	*data;
 	t_list			*node;
+	unsigned int	*index;
 
-	data = _ft_create_value_index(0);
-	if (!data)
-		return (0);
 	node = ft_lstnew(data);
 	if (!node)
-		return (free(data), 0);
+		return (0);
+	ft_lstadd_back(&(benchmark->stack_a), node);
+	index = _ft_create_value_index(0);
+	if (!index)
+		return (0);
+	node = ft_lstnew(index);
+	if (!node)
+		return (free(index), 0);
 	ft_lstadd_back(&(benchmark->index_a), node);
 	return (1);
 }
@@ -52,19 +56,27 @@ static int	_ft_add_node_index(t_benchmark *benchmark)
 int	ft_add_node(t_benchmark *benchmark, char *arg)
 {
 	int		*data;
-	t_list	*node;
+	char	**numbers;
+	size_t	i;
 
-	data = _ft_create_value_data(ft_atoi(arg));
-	if (!data)
+	numbers = ft_split(arg, ' ');
+	if (!numbers)
 		return (0);
-	if (ft_isinlst(benchmark->stack_a, data))
-		return (free(data), 0);
-	node = ft_lstnew(data);
-	if (!node)
-		return (free(data), 0);
-	ft_lstadd_back(&(benchmark->stack_a), node);
-	if (!_ft_add_node_index(benchmark))
-		return (free(data), 0);
+	i = 0;
+	while (numbers[i])
+	{
+		if (!ft_strisint(numbers[i]))
+			return (ft_strstrclear(numbers), 0);
+		data = _ft_create_value_data(ft_atoi(numbers[i]));
+		if (!data)
+			return (ft_strstrclear(numbers), 0);
+		if (ft_isinlst(benchmark->stack_a, data))
+			return (ft_strstrclear(numbers), free(data), 0);
+		if (!_ft_add_node_index(benchmark, data))
+			return (ft_strstrclear(numbers), free(data), 0);
+		i++;
+	}
+	ft_strstrclear(numbers);
 	return (1);
 }
 

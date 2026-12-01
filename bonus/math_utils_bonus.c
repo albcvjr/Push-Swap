@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 21:56:56 by acuevas           #+#    #+#             */
-/*   Updated: 2026/12/01 18:39:05 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:01:01 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,4 +48,17 @@ unsigned int	ft_compute_disorder(t_list *list)
 		node_i = node_i->next;
 	}
 	return (mistakes * 10000 / total);
+}
+
+void	ft_strstrclear(char **str)
+{
+	size_t	i;
+
+	i = 0;
+	while (str[i])
+	{
+		free(str[i]);
+		i++;
+	}
+	free(str);
 }

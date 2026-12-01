@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printfe.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:45:41 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 01:50:48 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 21:15:51 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,7 +71,7 @@ int	ft_printfe(char const *format, ...)
 	needle = ft_strchr(format, '%');
 	while (needle)
 	{
-		write(1, format + start, needle - (format + start));
+		write(2, format + start, needle - (format + start));
 		size += needle - (format + start) + _type_flag(args, needle + 1, 2);
 		start = needle - format + 2;
 		if (!check_bounds(start, format, args))

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_special_case.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
+/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 21:10:20 by acuevas           #+#    #+#             */
-/*   Updated: 2026/12/01 03:09:18 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 19:42:41 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,6 +58,8 @@ void	ft_special_case(t_benchmark *benchmark)
 {
 	unsigned int	count;
 
+	if (!ft_compute_disorder(benchmark->index_a))
+		return ;
 	count = ft_lstsize(benchmark->index_a);
 	while (ft_lstsize(benchmark->index_b) < count / 2)
 	{

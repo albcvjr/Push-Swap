@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:45:41 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:38:06 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:50:47 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,7 +61,7 @@ int	ft_printfe(char const *format, ...)
 	needle = ft_strchr(format, '%');
 	while (needle)
 	{
-		write(1, format + start, needle - (format + start));
+		write(2, format + start, needle - (format + start));
 		size += needle - (format + start) + _type_flag(args, needle + 1, 2);
 		start = needle - format + 2;
 		if (!check_bounds(start, format, args))

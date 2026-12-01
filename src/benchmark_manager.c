@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:24:24 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:44:58 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,8 @@ int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 	}
 	else if (ft_strncmp(arg, "--bench", ft_strlen("--bench") + 1) == 0)
 		benchmark->show_benchmark = 1;
-	else if (!ft_strisint(arg) || !ft_add_node(benchmark, arg))
+	else if (!ft_strncmp(arg, "--adaptive", ft_strlen("--adaptive") + 1) \
+		== 0 && !ft_add_node(benchmark, arg))
 		return (0);
 	return (1);
 }

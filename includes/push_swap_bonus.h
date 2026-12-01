@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:29:11 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:04:05 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,5 +60,6 @@ void			ft_update_indexes(t_benchmark *benchmark);
 int				ft_add_node(t_benchmark *benchmark, char *arg);
 unsigned int	ft_sqrt(unsigned int number);
 t_list			*ft_isinlst(t_list *list, void *value);
+void			ft_strstrclear(char **str);
 
 #endif

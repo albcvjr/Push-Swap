@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 22:48:12 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/12/01 18:37:39 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:03:25 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ void	ft_init_benchmark(t_benchmark *benchmark)
 
 int	ft_update_benchmark(char *arg, t_benchmark *benchmark)
 {
-	if (!ft_strisint(arg) || !ft_add_node(benchmark, arg))
+	if (!ft_add_node(benchmark, arg))
 		return (0);
 	return (1);
 }
