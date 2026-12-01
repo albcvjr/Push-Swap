@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 00:12:18 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:42:33 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 02:00:27 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,13 @@
 
 /*
 	Description:
-		The function ft_strisint check if string is a positive number or 
+		The function 'ft_strisint' checks if string is a positive number or 
 		negative.
 
 	Args:
 		char *str: the string to check
 */
+
 int	ft_strisint(char *str)
 {
 	char	*to_str;

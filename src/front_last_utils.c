@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:56 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:24:16 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 01:55:16 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,13 @@
 
 /*
 	Description:
-		The function ft_ra moves the first node to the last node of the
+		The function 'ft_ra' moves the first node to the last node of the
 		benchmark->index_a.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_ra(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -35,12 +36,13 @@ void	ft_ra(t_benchmark *benchmark)
 
 /*
 	Description:
-		The function ft_rb moves the first node to the last node of the
+		The function 'ft_rb' moves the first node to the last node of the
 		benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_rb(t_benchmark *benchmark)
 {
 	t_list	*node;
@@ -56,12 +58,13 @@ void	ft_rb(t_benchmark *benchmark)
 
 /*
 	Description:
-		La funcion ft_rr mueve el nodo primero al nodo ultimo del 
-		benchmark->index_a y benchmark->index_b.
+		The function 'ft_rr' moves the first node to the last node of the
+		benchmark->index_a and benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_rr(t_benchmark *benchmark)
 {
 	t_list	*node;

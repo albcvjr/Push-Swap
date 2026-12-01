@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 20:45:49 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:54:07 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 03:10:09 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,13 @@
 
 /*
 	Description:
-		Return the minimum node
+		The 'ft_min' function, returns the minimum node.
 
 	Args:
-		t_list *node1: node 1
-		t_list *node2: node 2
+		t_list *ret: node
+		t_list *node: node
 */
+
 t_list	*ft_min(t_list *ret, t_list *node)
 {
 	if (!ret)
@@ -31,12 +32,13 @@ t_list	*ft_min(t_list *ret, t_list *node)
 
 /*
 	Description:
-		Return the maximum node
+		The 'ft_max' function, returns the maximum node.
 
 	Args:
-		t_list *node1: node 1
-		t_list *node2: node 2
+		t_list *ret: node
+		t_list *node: node
 */
+
 t_list	*ft_max(t_list *ret, t_list *node)
 {
 	if (!ret)

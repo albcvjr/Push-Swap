@@ -6,7 +6,7 @@
 /*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 21:43:23 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 22:49:07 by acuevas          ###   ########.fr       */
+/*   Updated: 2026/12/01 02:01:18 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,13 @@
 
 /*
 	Description:
-		The ft_sa function switch places of first and second node of
+		The function 'ft_sa' switchs places of first and second node of
 		benchmark->index_a.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_sa(t_benchmark *benchmark)
 {
 	t_list	*n1;
@@ -38,12 +39,13 @@ void	ft_sa(t_benchmark *benchmark)
 
 /*
 	Description:
-		The ft_sb function switch places of first and second node of
-		benchmark->index_b.
+		The function 'ft_sb' switchs places of first and second node
+		of benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_sb(t_benchmark *benchmark)
 {
 	t_list	*n1;
@@ -62,12 +64,13 @@ void	ft_sb(t_benchmark *benchmark)
 
 /*
 	Description:
-		Function ft_ss switch places of first and second node of
-		benchmark->index_a and benchmark->index_b.
+		The function 'ft_ss' switchs places of first and second node
+		of benchmark->index_a and benchmark->index_b.
 
 	Args:
 		t_benchmark *benchmark: data of benchmark
 */
+
 void	ft_ss(t_benchmark *benchmark)
 {
 	t_list	*n1;

@@ -6,7 +6,7 @@
 /*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:00:37 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:37:42 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:18:22 by dbenjume         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,16 +16,12 @@
 # ifndef ERROR_MSG
 #  define ERROR_MSG "Error\n"
 # endif
-# ifndef OK_MSG
-#  define OK_MSG "OK\n"
-# endif
 
 # include "libft.h"
 # include "ft_printf.h"
 
 typedef struct s_benchmark
 {
-	void			(*sort)(struct s_benchmark *);
 	t_list			*stack_a;
 	t_list			*stack_b;
 	t_list			*index_a;

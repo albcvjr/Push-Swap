@@ -3,15 +3,24 @@
 /*                                                        :::      ::::::::   */
 /*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dbenjume <dbenjume@student.42madrid.com    +#+  +:+       +#+        */
+/*   By: acuevas <acuevas@student.42madrid.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 22:21:26 by dbenjume          #+#    #+#             */
-/*   Updated: 2026/11/30 23:30:27 by dbenjume         ###   ########.fr       */
+/*   Updated: 2026/12/01 03:03:08 by acuevas          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap_bonus.h"
 #include "get_next_line.h"
+
+/*
+	Description:
+		Matches an input line to a supported Push_swap operation and applies it.
+
+	Args:
+		char *input: operation line read from standard input
+		t_benchmark *benchmark: checker state whose stacks are updated
+*/
 
 static int	_ft_cases(char *input, t_benchmark *benchmark)
 {
@@ -42,6 +51,15 @@ static int	_ft_cases(char *input, t_benchmark *benchmark)
 	return (1);
 }
 
+/*
+	Description:
+		Reads and executes operation lines from standard input until EOF or
+		an invalid instruction is encountered.
+
+	Args:
+		t_benchmark *benchmark: checker state whose stacks are updated
+*/
+
 static int	_ft_input(t_benchmark *benchmark)
 {
 	char	*input;
@@ -66,6 +84,16 @@ static int	_ft_input(t_benchmark *benchmark)
 	return (1);
 }
 
+/*
+	Description:
+		Parses the initial stack and operation sequence, then reports whether
+		the operations leave stack_a sorted and stack_b empty.
+
+	Args:
+		int argc: number of command-line arguments
+		char **argv: command-line arguments
+*/
+
 int	main(int argc, char **argv)
 {
 	t_benchmark	benchmark;
@@ -86,7 +114,7 @@ int	main(int argc, char **argv)
 		return (ft_clear_benchmark(&benchmark), 0);
 	if (!ft_compute_disorder(benchmark.index_a) && \
 		!ft_lstsize(benchmark.index_b))
-		ft_printf(OK_MSG);
+		ft_printf("OK");
 	else
 		ft_printfe(ERROR_MSG);
 	ft_clear_benchmark(&benchmark);
